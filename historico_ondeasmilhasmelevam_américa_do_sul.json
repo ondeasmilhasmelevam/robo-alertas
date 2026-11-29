@@ -17,6 +17,18 @@
       "route": "GRU->MVD",
       "source": "smiles",
       "miles": 48000
+    },
+    "GRU-MDZ-smiles-47000-3e4208af": {
+      "sent_at": "2026-11-29T00:06:56.049597",
+      "route": "GRU->MDZ",
+      "source": "smiles",
+      "miles": 47000
+    },
+    "GIG-EZE-smiles-49000-89e2445f": {
+      "sent_at": "2026-11-29T00:06:56.049597",
+      "route": "GIG->EZE",
+      "source": "smiles",
+      "miles": 49000
     }
   },
   "best_prices": {
@@ -31,6 +43,20 @@
       "miles": 48000,
       "sent_at": "2026-11-28T00:05:25.869947",
       "route": "GRU->MVD",
+      "source": "smiles",
+      "cabin": "economy"
+    },
+    "GRU-MDZ|smiles|economy": {
+      "miles": 47000,
+      "sent_at": "2026-11-29T00:06:56.049597",
+      "route": "GRU->MDZ",
+      "source": "smiles",
+      "cabin": "economy"
+    },
+    "GIG-EZE|smiles|economy": {
+      "miles": 49000,
+      "sent_at": "2026-11-29T00:06:56.049597",
+      "route": "GIG->EZE",
       "source": "smiles",
       "cabin": "economy"
     }
