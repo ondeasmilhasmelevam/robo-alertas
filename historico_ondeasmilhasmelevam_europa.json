@@ -1307,6 +1307,12 @@
       "route": "BOG->AMS",
       "source": "smiles_drop",
       "miles": 342000
+    },
+    "GRU-MAD-british-36750-0171c907": {
+      "sent_at": "2026-11-29T03:02:42.113433",
+      "route": "GRU->MAD",
+      "source": "british",
+      "miles": 36750
     }
   },
   "best_prices": {
@@ -1977,7 +1983,7 @@
     },
     "GRU-MAD|british|premium": {
       "miles": 36750,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-29T03:02:42.113433",
       "route": "GRU->MAD",
       "source": "british",
       "cabin": "premium"
