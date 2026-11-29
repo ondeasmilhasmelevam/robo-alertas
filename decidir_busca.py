@@ -56,7 +56,7 @@ COTA_MINIMA = 200
 # ORCAMENTO MEDIDO EM 28/11/2026 (nao e estimativa):
 #   varredura completa das 21h .... 598 chamadas
 #   varredura avios (cada uma) .... ~82 chamadas   <- a estimativa era 45
-#   rodada das 9h (sem-avios) ..... ~150, AINDA NAO MEDIDA
+#   rodada das 9h (sem-avios) ..... ~308 chamadas   <- a estimativa era 150
 #
 # Historico das duas correcoes, pra ninguem repetir:
 # - As 3h sairam em 28/11 de manha. O motivo escrito era que tirar elas
@@ -69,11 +69,28 @@ COTA_MINIMA = 200
 #   e e a mais distante da virada da meia-noite, que e quando a Ibéria libera.
 #   Um dia de dados e pouco; se o grupo Europa cair, o primeiro suspeito e
 #   esta decisao e as 6h voltam.
-# Conta de hoje: 598 + 2x82 = 762, sobram 238 pras 9h.
+# - As 2h sairam em 29/11, a pedido do Felipe, e desta vez com o custo das 9h
+#   MEDIDO. Em 29/11 a rodada das 9h conseguiu rodar pela primeira vez e o dia
+#   fechou em 1000 de 1000: ela comecou com 255 e encostou no teto, com parte
+#   das consultas recusada (cota_seats.txt ficou em zero exato). O custo real
+#   dela nao e 150: os 3 grupos sem Avios dao 24 dos 45 pares (programa,
+#   cabine) dos 5 grupos, 53% da completa = ~308 chamadas.
+#   Tirar as 2h libera 82, e 255 + 82 = 337 > 308: passa a caber.
+# Conta de hoje: 598 (21h) + 82 (avios 0h) + 308 (9h) = 988 de 1000. CABE, mas
+# no osso: sobram ~12 e nao da mais pra forcar busca a mao no mesmo dia sem
+# cortar a rodada das 9h. Antes de acrescentar QUALQUER coisa, medir de novo.
+#
+# Por que COTA_MINIMA continua 200 e nao 308 (o custo real): entre uma rodada
+# cortada e nenhuma rodada, a cortada e melhor pro grupo Brasil. O corte cai
+# nas consultas do fim da fila — cabine executiva e programa exotico
+# (turkish, flyingblue, delta, aeroplan), que so o America do Norte e o
+# America Central usam. Os 4 programas do Brasil (american, azul, latam,
+# smiles) sao os mais comuns e entram no comeco da fila: em 29/11, com 255 de
+# 308, o Brasil recebeu os 17 alertas inteiros. Subir pra 308 trocaria "grupo
+# Central perde a cabine executiva" por "Brasil fica mudo o dia todo".
 HORARIOS = [
     (21, "completo", ""),           # 21h: todo mundo
     (0,  "avios",    ""),           # madrugada: horario de liberacao da Avios
-    (2,  "avios",    ""),
     (9,  "completo", "sem-avios"),  # 9h: a vez dos grupos sem Avios
 ]
 

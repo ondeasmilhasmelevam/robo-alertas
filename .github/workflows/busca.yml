@@ -8,18 +8,27 @@ name: Busca de alertas
 # dela sai limpo, sem nada misturado):
 #   varredura COMPLETA ... 598 chamadas. Sobraram 402 de 1000.
 # A estimativa anterior neste comentario era ~350-400. Estava ERRADA em ~50%.
-# Com 598 na completa, o dia inteiro NAO cabe folgado: as 4 varreduras de Avios
-# (~45 cada, agora que o qatar saiu) levam ~180, e a das 9h ~200 — total ~980
-# de 1000, sem margem pra forcar busca a mao. Nao acrescentar horario nem
-# programa sem medir de novo por aqui.
-#   varredura AVIOS (iberia/british) ... ~45 chamadas
-# Por isso 5 varreduras completas por dia NAO cabem (seriam 1750). O desenho:
-#   21h -> completa (598, medida) + 0h, 2h e 6h -> avios (~45 cada)
-#   9h  -> completa so nos grupos sem Avios (~200)
-# O horario das 3h saiu em 28/11/2026 pra essa conta fechar — ver o comentario
-# em cima de HORARIOS no decidir_busca.py.
-# Da uns 800/dia, sobrando pouco pra forcar busca a mao: antes de acrescentar
-# horario ou programa, meca o gasto.
+#   varredura AVIOS (iberia/british) ... 82 chamadas, MEDIDA em 28/11/2026.
+#     A estimativa que estava aqui era ~45 — tambem errada, e por quase o dobro.
+#   rodada das 9h (grupos sem Avios) ... ~308 chamadas. A estimativa era ~200.
+#     Nao foi medida com a cota limpa: sai dos 24 pares (programa, cabine) dos
+#     3 grupos sem Avios contra os 45 pares dos 5 grupos = 53% da completa.
+#     Em 29/11/2026 ela rodou com 255 disponiveis, encostou no teto de 1000 e
+#     teve consultas recusadas (cota_seats.txt ficou em zero exato).
+#
+# O DESENHO DE HOJE (29/11/2026), depois de tirar as 2h:
+#   21h -> completa, todos os grupos ....... 598
+#    0h -> avios (hora de liberacao Avios) .. 82
+#    9h -> completa so nos grupos sem Avios  308
+#                                     total  988 de 1000
+# CABE, mas no osso: sobram ~12 chamadas. Forcar uma busca a mao no mesmo dia
+# corta a rodada das 9h. Nao acrescentar horario nem programa sem medir de novo
+# por aqui.
+# Historico das saidas, pra ninguem repor sem ler: as 3h sairam em 28/11 de
+# manha (com a conta errada de 45), as 6h em 28/11 a tarde (com a conta certa,
+# porque as 9h cediam a vez todo dia) e as 2h em 29/11 (porque as 9h finalmente
+# rodaram e mostraram que custam 308, nao 200). Ver o comentario em cima de
+# HORARIOS no decidir_busca.py.
 # Em 27/11/2026 o programa `qatar` foi desligado (PROGRAMAS_DESLIGADOS no
 # engine.py): pedia 17 consultas por dia e nunca entregou um alerta, porque
 # saindo da America do Sul ele so vai pra Doha e nenhum grupo compra 'asia'.
