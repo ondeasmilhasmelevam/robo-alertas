@@ -1313,6 +1313,216 @@
       "route": "GRU->MAD",
       "source": "british",
       "miles": 36750
+    },
+    "BOG-FRA-lufthansa-43871-e9f0f2c7": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "BOG->FRA",
+      "source": "lufthansa",
+      "miles": 43871
+    },
+    "BOG-LHR-aeroplan-80000-b24217bc": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "BOG->LHR",
+      "source": "aeroplan",
+      "miles": 80000
+    },
+    "BOG-AMS-smiles-342000-89e2445f": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "BOG->AMS",
+      "source": "smiles",
+      "miles": 342000
+    },
+    "REC-MAD-iberia-16000-b53e04b8": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "REC->MAD",
+      "source": "iberia",
+      "miles": 16000
+    },
+    "REC-MAD-british-16000-47319008": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "REC->MAD",
+      "source": "british",
+      "miles": 16000
+    },
+    "GRU-MAD-virginatlantic-17000-57249a4a": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "GRU->MAD",
+      "source": "virginatlantic",
+      "miles": 17000
+    },
+    "GRU-MAD-iberia-20000-6fe3a653": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "GRU->MAD",
+      "source": "iberia",
+      "miles": 20000
+    },
+    "GRU-MAD-british-20000-6fe3a653": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "GRU->MAD",
+      "source": "british",
+      "miles": 20000
+    },
+    "GRU-MAD-latam-60626-2a0ceb24": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "GRU->MAD",
+      "source": "latam",
+      "miles": 60626
+    },
+    "FOR-LIS-virginatlantic-17000-357d4ee1": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "FOR->LIS",
+      "source": "virginatlantic",
+      "miles": 17000
+    },
+    "FOR-LIS-latam-61204-3b3bcc6c": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "FOR->LIS",
+      "source": "latam",
+      "miles": 61204
+    },
+    "BOG-CDG-virginatlantic-17000-84ca86df": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "BOG->CDG",
+      "source": "virginatlantic",
+      "miles": 17000
+    },
+    "BOG-CDG-smiles-94000-a46a827d": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "BOG->CDG",
+      "source": "smiles",
+      "miles": 94000
+    },
+    "LIM-MAD-virginatlantic-17000-2cff9c84": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "LIM->MAD",
+      "source": "virginatlantic",
+      "miles": 17000
+    },
+    "LIM-MAD-smiles-108000-a46a827d": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "LIM->MAD",
+      "source": "smiles",
+      "miles": 108000
+    },
+    "GIG-FCO-virginatlantic-17000-e317297d": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "GIG->FCO",
+      "source": "virginatlantic",
+      "miles": 17000
+    },
+    "GIG-AMS-virginatlantic-17000-89e2445f": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "GIG->AMS",
+      "source": "virginatlantic",
+      "miles": 17000
+    },
+    "SCL-MAD-virginatlantic-17000-a6e38e9a": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "SCL->MAD",
+      "source": "virginatlantic",
+      "miles": 17000
+    },
+    "SCL-AMS-virginatlantic-17000-4ea15b22": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "SCL->AMS",
+      "source": "virginatlantic",
+      "miles": 17000
+    },
+    "GRU-AMS-virginatlantic-17000-a87fd4c4": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "GRU->AMS",
+      "source": "virginatlantic",
+      "miles": 17000
+    },
+    "GIG-CDG-virginatlantic-17000-3e375f83": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "GIG->CDG",
+      "source": "virginatlantic",
+      "miles": 17000
+    },
+    "EZE-MAD-virginatlantic-17000-96c29267": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "EZE->MAD",
+      "source": "virginatlantic",
+      "miles": 17000
+    },
+    "EZE-FCO-virginatlantic-17000-4ea15b22": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "EZE->FCO",
+      "source": "virginatlantic",
+      "miles": 17000
+    },
+    "EZE-CDG-virginatlantic-17000-4ea15b22": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "EZE->CDG",
+      "source": "virginatlantic",
+      "miles": 17000
+    },
+    "EZE-AMS-virginatlantic-17000-4ea15b22": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "EZE->AMS",
+      "source": "virginatlantic",
+      "miles": 17000
+    },
+    "SCL-CDG-virginatlantic-17000-2cff9c84": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "SCL->CDG",
+      "source": "virginatlantic",
+      "miles": 17000
+    },
+    "BOG-MAD-virginatlantic-17000-84ca86df": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "BOG->MAD",
+      "source": "virginatlantic",
+      "miles": 17000
+    },
+    "EZE-LHR-british-30500-3767ca10": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "EZE->LHR",
+      "source": "british",
+      "miles": 30500
+    },
+    "EZE-BCN-smiles-54000-89e2445f": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "EZE->BCN",
+      "source": "smiles",
+      "miles": 54000
+    },
+    "BOG-LHR-smiles-92000-a46a827d": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "BOG->LHR",
+      "source": "smiles",
+      "miles": 92000
+    },
+    "GRU-MAD-iberia-36750-6551d751": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "GRU->MAD",
+      "source": "iberia",
+      "miles": 36750
+    },
+    "GRU-LHR-british-55000-e76500d8": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "GRU->LHR",
+      "source": "british",
+      "miles": 55000
+    },
+    "GIG-LHR-british-55000-c7821360": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "GIG->LHR",
+      "source": "british",
+      "miles": 55000
+    },
+    "EZE-LHR-british-60500-2e1c5330": {
+      "sent_at": "2026-11-30T00:16:42.828299",
+      "route": "EZE->LHR",
+      "source": "british",
+      "miles": 60500
+    },
+    "GRU-MAD-latam_drop-60626-d41d8cd9": {
+      "sent_at": "2026-11-30T00:16:44.277456",
+      "route": "GRU->MAD",
+      "source": "latam_drop",
+      "miles": 60626
     }
   },
   "best_prices": {
@@ -1332,7 +1542,7 @@
     },
     "GRU-MAD|iberia|economy": {
       "miles": 20000,
-      "sent_at": "2026-11-28T00:14:46.386674",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "GRU->MAD",
       "source": "iberia",
       "cabin": "economy"
@@ -1374,7 +1584,7 @@
     },
     "REC-MAD|iberia|economy": {
       "miles": 16000,
-      "sent_at": "2026-11-26T06:17:40.464672",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "REC->MAD",
       "source": "iberia",
       "cabin": "economy"
@@ -1388,7 +1598,7 @@
     },
     "BOG-FRA|lufthansa|business": {
       "miles": 43871,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "BOG->FRA",
       "source": "lufthansa",
       "cabin": "business"
@@ -1479,14 +1689,14 @@
     },
     "BOG-AMS|smiles|business": {
       "miles": 342000,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "BOG->AMS",
       "source": "smiles",
       "cabin": "business"
     },
     "REC-MAD|british|economy": {
       "miles": 16000,
-      "sent_at": "2026-11-27T14:39:42.236519",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "REC->MAD",
       "source": "british",
       "cabin": "economy"
@@ -1500,28 +1710,28 @@
     },
     "GRU-MAD|virginatlantic|economy": {
       "miles": 17000,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "GRU->MAD",
       "source": "virginatlantic",
       "cabin": "economy"
     },
     "GRU-MAD|british|economy": {
       "miles": 20000,
-      "sent_at": "2026-11-28T00:14:46.386674",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "GRU->MAD",
       "source": "british",
       "cabin": "economy"
     },
     "GRU-MAD|latam|economy": {
-      "miles": 62831,
-      "sent_at": "2026-11-27T06:41:38.307465",
+      "miles": 60626,
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "GRU->MAD",
       "source": "latam",
       "cabin": "economy"
     },
     "EZE-MAD|virginatlantic|economy": {
       "miles": 17000,
-      "sent_at": "2026-11-28T00:14:46.386674",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "EZE->MAD",
       "source": "virginatlantic",
       "cabin": "economy"
@@ -1535,28 +1745,28 @@
     },
     "LIM-MAD|virginatlantic|economy": {
       "miles": 17000,
-      "sent_at": "2026-11-28T00:14:46.386674",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "LIM->MAD",
       "source": "virginatlantic",
       "cabin": "economy"
     },
     "LIM-MAD|smiles|economy": {
       "miles": 108000,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "LIM->MAD",
       "source": "smiles",
       "cabin": "economy"
     },
     "FOR-LIS|virginatlantic|economy": {
       "miles": 17000,
-      "sent_at": "2026-11-27T06:41:38.307465",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "FOR->LIS",
       "source": "virginatlantic",
       "cabin": "economy"
     },
     "FOR-LIS|latam|economy": {
-      "miles": 63102,
-      "sent_at": "2026-11-26T06:17:40.464672",
+      "miles": 61204,
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "FOR->LIS",
       "source": "latam",
       "cabin": "economy"
@@ -1605,7 +1815,7 @@
     },
     "BOG-MAD|virginatlantic|economy": {
       "miles": 17000,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "BOG->MAD",
       "source": "virginatlantic",
       "cabin": "economy"
@@ -1619,21 +1829,21 @@
     },
     "BOG-CDG|virginatlantic|economy": {
       "miles": 17000,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "BOG->CDG",
       "source": "virginatlantic",
       "cabin": "economy"
     },
     "BOG-CDG|smiles|economy": {
       "miles": 94000,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "BOG->CDG",
       "source": "smiles",
       "cabin": "economy"
     },
     "SCL-MAD|virginatlantic|economy": {
       "miles": 17000,
-      "sent_at": "2026-11-28T00:14:46.386674",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "SCL->MAD",
       "source": "virginatlantic",
       "cabin": "economy"
@@ -1661,7 +1871,7 @@
     },
     "EZE-AMS|virginatlantic|economy": {
       "miles": 17000,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "EZE->AMS",
       "source": "virginatlantic",
       "cabin": "economy"
@@ -1682,35 +1892,35 @@
     },
     "EZE-FCO|virginatlantic|economy": {
       "miles": 17000,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "EZE->FCO",
       "source": "virginatlantic",
       "cabin": "economy"
     },
     "SCL-AMS|virginatlantic|economy": {
       "miles": 17000,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "SCL->AMS",
       "source": "virginatlantic",
       "cabin": "economy"
     },
     "SCL-CDG|virginatlantic|economy": {
       "miles": 17000,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "SCL->CDG",
       "source": "virginatlantic",
       "cabin": "economy"
     },
     "EZE-CDG|virginatlantic|economy": {
       "miles": 17000,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "EZE->CDG",
       "source": "virginatlantic",
       "cabin": "economy"
     },
     "GRU-AMS|virginatlantic|economy": {
       "miles": 17000,
-      "sent_at": "2026-11-28T00:14:46.386674",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "GRU->AMS",
       "source": "virginatlantic",
       "cabin": "economy"
@@ -1724,7 +1934,7 @@
     },
     "GIG-FCO|virginatlantic|economy": {
       "miles": 17000,
-      "sent_at": "2026-11-28T00:14:46.386674",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "GIG->FCO",
       "source": "virginatlantic",
       "cabin": "economy"
@@ -1738,7 +1948,7 @@
     },
     "GIG-AMS|virginatlantic|economy": {
       "miles": 17000,
-      "sent_at": "2026-11-27T06:41:38.307465",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "GIG->AMS",
       "source": "virginatlantic",
       "cabin": "economy"
@@ -1759,7 +1969,7 @@
     },
     "GIG-CDG|virginatlantic|economy": {
       "miles": 17000,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "GIG->CDG",
       "source": "virginatlantic",
       "cabin": "economy"
@@ -1794,7 +2004,7 @@
     },
     "EZE-LHR|british|economy": {
       "miles": 30500,
-      "sent_at": "2026-11-26T06:17:40.464672",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "EZE->LHR",
       "source": "british",
       "cabin": "economy"
@@ -1808,7 +2018,7 @@
     },
     "EZE-BCN|smiles|economy": {
       "miles": 54000,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "EZE->BCN",
       "source": "smiles",
       "cabin": "economy"
@@ -1829,7 +2039,7 @@
     },
     "BOG-LHR|smiles|economy": {
       "miles": 92000,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "BOG->LHR",
       "source": "smiles",
       "cabin": "economy"
@@ -1878,7 +2088,7 @@
     },
     "BOG-LHR|aeroplan|business": {
       "miles": 80000,
-      "sent_at": "2026-11-28T00:14:46.386674",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "BOG->LHR",
       "source": "aeroplan",
       "cabin": "business"
@@ -1926,8 +2136,8 @@
       "cabin": "economy"
     },
     "GRU-MAD|latam_drop|economy": {
-      "miles": 62831,
-      "sent_at": "2026-11-27T06:41:49.294356",
+      "miles": 60626,
+      "sent_at": "2026-11-30T00:16:44.277456",
       "route": "GRU->MAD",
       "source": "latam_drop",
       "cabin": "economy"
@@ -1976,7 +2186,7 @@
     },
     "GRU-MAD|iberia|premium": {
       "miles": 36750,
-      "sent_at": "2026-11-27T14:42:45.896416",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "GRU->MAD",
       "source": "iberia",
       "cabin": "premium"
@@ -1990,14 +2200,14 @@
     },
     "GRU-LHR|british|premium": {
       "miles": 55000,
-      "sent_at": "2026-11-28T05:03:10.805547",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "GRU->LHR",
       "source": "british",
       "cabin": "premium"
     },
     "GIG-LHR|british|premium": {
       "miles": 55000,
-      "sent_at": "2026-11-28T03:02:34.276650",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "GIG->LHR",
       "source": "british",
       "cabin": "premium"
@@ -2025,7 +2235,7 @@
     },
     "EZE-LHR|british|premium": {
       "miles": 60500,
-      "sent_at": "2026-11-29T00:14:53.597517",
+      "sent_at": "2026-11-30T00:16:42.828299",
       "route": "EZE->LHR",
       "source": "british",
       "cabin": "premium"
