@@ -53,26 +53,44 @@
       "route": "GRU->PTY",
       "source": "smiles_drop",
       "miles": 67000
+    },
+    "GRU-PUJ-american-99000-35466bce": {
+      "sent_at": "2026-12-01T00:18:17.737597",
+      "route": "GRU->PUJ",
+      "source": "american",
+      "miles": 99000
+    },
+    "GRU-AUA-american-99000-9b76b41a": {
+      "sent_at": "2026-12-01T00:18:17.737597",
+      "route": "GRU->AUA",
+      "source": "american",
+      "miles": 99000
+    },
+    "GRU-PTY-smiles-67000-f8ea476f": {
+      "sent_at": "2026-12-01T00:18:17.737597",
+      "route": "GRU->PTY",
+      "source": "smiles",
+      "miles": 67000
     }
   },
   "best_prices": {
     "GRU-AUA|american|business": {
       "miles": 99000,
-      "sent_at": "2026-11-29T00:16:34.694515",
+      "sent_at": "2026-12-01T00:18:17.737597",
       "route": "GRU->AUA",
       "source": "american",
       "cabin": "business"
     },
     "GRU-PUJ|american|business": {
       "miles": 99000,
-      "sent_at": "2026-11-30T00:18:18.674976",
+      "sent_at": "2026-12-01T00:18:17.737597",
       "route": "GRU->PUJ",
       "source": "american",
       "cabin": "business"
     },
     "GRU-PTY|smiles|economy": {
       "miles": 67000,
-      "sent_at": "2026-11-30T00:18:18.674976",
+      "sent_at": "2026-12-01T00:18:17.737597",
       "route": "GRU->PTY",
       "source": "smiles",
       "cabin": "economy"
