@@ -107,6 +107,12 @@
       "route": "GIG->MCO",
       "source": "smiles_drop",
       "miles": 207000
+    },
+    "GIG-YYZ-smiles-247000-6e2eba38": {
+      "sent_at": "2026-12-01T12:04:52.019223",
+      "route": "GIG->YYZ",
+      "source": "smiles",
+      "miles": 247000
     }
   },
   "best_prices": {
@@ -126,7 +132,7 @@
     },
     "GIG-YYZ|smiles|business": {
       "miles": 247000,
-      "sent_at": "2026-12-01T00:17:02.106932",
+      "sent_at": "2026-12-01T12:04:52.019223",
       "route": "GIG->YYZ",
       "source": "smiles",
       "cabin": "business"

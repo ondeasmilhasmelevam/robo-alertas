@@ -383,6 +383,30 @@
       "route": "SDU->GRU",
       "source": "american_drop",
       "miles": 7500
+    },
+    "SDU-SSA-american-7500-f8ea476f": {
+      "sent_at": "2026-12-01T12:05:33.722986",
+      "route": "SDU->SSA",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-GYN-american-7500-b24217bc": {
+      "sent_at": "2026-12-01T12:05:33.722986",
+      "route": "GIG->GYN",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-SSA-american-7500-b24217bc": {
+      "sent_at": "2026-12-01T12:05:33.722986",
+      "route": "GIG->SSA",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-MAO-american-7500-b24217bc": {
+      "sent_at": "2026-12-01T12:05:33.722986",
+      "route": "GIG->MAO",
+      "source": "american",
+      "miles": 7500
     }
   },
   "best_prices": {
@@ -444,7 +468,7 @@
     },
     "GIG-SSA|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-01T00:19:58.500339",
+      "sent_at": "2026-12-01T12:05:33.722986",
       "route": "GIG->SSA",
       "source": "american",
       "cabin": "economy"
@@ -465,7 +489,7 @@
     },
     "SDU-SSA|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-01T00:19:58.500339",
+      "sent_at": "2026-12-01T12:05:33.722986",
       "route": "SDU->SSA",
       "source": "american",
       "cabin": "economy"
@@ -521,7 +545,7 @@
     },
     "GIG-MAO|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-01T00:19:58.500339",
+      "sent_at": "2026-12-01T12:05:33.722986",
       "route": "GIG->MAO",
       "source": "american",
       "cabin": "economy"
@@ -535,7 +559,7 @@
     },
     "GIG-GYN|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-01T00:19:58.500339",
+      "sent_at": "2026-12-01T12:05:33.722986",
       "route": "GIG->GYN",
       "source": "american",
       "cabin": "economy"
