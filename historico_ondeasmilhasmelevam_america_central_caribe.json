@@ -83,6 +83,12 @@
       "route": "GRU->AUA",
       "source": "american",
       "miles": 99000
+    },
+    "GRU-PTY-smiles-67000-b24217bc": {
+      "sent_at": "2026-12-02T12:06:26.708795",
+      "route": "GRU->PTY",
+      "source": "smiles",
+      "miles": 67000
     }
   },
   "best_prices": {
@@ -102,7 +108,7 @@
     },
     "GRU-PTY|smiles|economy": {
       "miles": 67000,
-      "sent_at": "2026-12-01T00:18:17.737597",
+      "sent_at": "2026-12-02T12:06:26.708795",
       "route": "GRU->PTY",
       "source": "smiles",
       "cabin": "economy"

@@ -557,12 +557,24 @@
       "route": "GIG->IGU",
       "source": "american_drop",
       "miles": 7500
+    },
+    "GIG-CGB-american-7500-6e2eba38": {
+      "sent_at": "2026-12-02T12:06:37.948571",
+      "route": "GIG->CGB",
+      "source": "american",
+      "miles": 7500
+    },
+    "SDU-CGH-american-7500-b24217bc": {
+      "sent_at": "2026-12-02T12:06:37.948571",
+      "route": "SDU->CGH",
+      "source": "american",
+      "miles": 7500
     }
   },
   "best_prices": {
     "SDU-CGH|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-02T00:15:52.084391",
+      "sent_at": "2026-12-02T12:06:37.948571",
       "route": "SDU->CGH",
       "source": "american",
       "cabin": "economy"
@@ -765,7 +777,7 @@
     },
     "GIG-CGB|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-02T00:15:52.084391",
+      "sent_at": "2026-12-02T12:06:37.948571",
       "route": "GIG->CGB",
       "source": "american",
       "cabin": "economy"
