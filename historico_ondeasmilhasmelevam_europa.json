@@ -2123,6 +2123,12 @@
       "route": "BOG->MAD",
       "source": "smiles_drop",
       "miles": 316000
+    },
+    "REC-MAD-iberia-16000-687860cf": {
+      "sent_at": "2026-12-02T03:02:03.099565",
+      "route": "REC->MAD",
+      "source": "iberia",
+      "miles": 16000
     }
   },
   "best_prices": {
@@ -2184,7 +2190,7 @@
     },
     "REC-MAD|iberia|economy": {
       "miles": 16000,
-      "sent_at": "2026-12-02T00:12:46.141485",
+      "sent_at": "2026-12-02T03:02:03.099565",
       "route": "REC->MAD",
       "source": "iberia",
       "cabin": "economy"
