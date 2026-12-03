@@ -95,6 +95,12 @@
       "route": "CNF->AEP",
       "source": "smiles_drop",
       "miles": 38000
+    },
+    "GIG-AEP-smiles-38000-888f202a": {
+      "sent_at": "2026-12-03T00:04:40.346189",
+      "route": "GIG->AEP",
+      "source": "smiles",
+      "miles": 38000
     }
   },
   "best_prices": {
@@ -134,8 +140,8 @@
       "cabin": "economy"
     },
     "GIG-AEP|smiles|economy": {
-      "miles": 40000,
-      "sent_at": "2026-11-30T00:07:37.990052",
+      "miles": 38000,
+      "sent_at": "2026-12-03T00:04:40.346189",
       "route": "GIG->AEP",
       "source": "smiles",
       "cabin": "economy"
