@@ -2471,12 +2471,30 @@
       "route": "GRU->AMS",
       "source": "flyingblue_drop",
       "miles": 63750
+    },
+    "EZE-MAD-iberia-24000-c6df026f": {
+      "sent_at": "2026-12-03T03:02:42.788443",
+      "route": "EZE->MAD",
+      "source": "iberia",
+      "miles": 24000
+    },
+    "GRU-MAD-british-36750-07125b75": {
+      "sent_at": "2026-12-03T03:02:43.783498",
+      "route": "GRU->MAD",
+      "source": "british",
+      "miles": 36750
+    },
+    "EZE-MAD-iberia-44000-a7c95978": {
+      "sent_at": "2026-12-03T03:02:45.181653",
+      "route": "EZE->MAD",
+      "source": "iberia",
+      "miles": 44000
     }
   },
   "best_prices": {
     "EZE-MAD|iberia|economy": {
       "miles": 24000,
-      "sent_at": "2026-12-03T00:14:10.460325",
+      "sent_at": "2026-12-03T03:02:42.788443",
       "route": "EZE->MAD",
       "source": "iberia",
       "cabin": "economy"
@@ -3141,7 +3159,7 @@
     },
     "GRU-MAD|british|premium": {
       "miles": 36750,
-      "sent_at": "2026-12-03T00:14:10.460325",
+      "sent_at": "2026-12-03T03:02:43.783498",
       "route": "GRU->MAD",
       "source": "british",
       "cabin": "premium"
@@ -3176,7 +3194,7 @@
     },
     "EZE-MAD|iberia|premium": {
       "miles": 44000,
-      "sent_at": "2026-11-28T00:14:46.386674",
+      "sent_at": "2026-12-03T03:02:45.181653",
       "route": "EZE->MAD",
       "source": "iberia",
       "cabin": "premium"
