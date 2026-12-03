@@ -161,12 +161,18 @@
       "route": "GIG->JFK",
       "source": "smiles",
       "miles": 79000
+    },
+    "GIG-MCO-smiles-207000-6c41a760": {
+      "sent_at": "2026-12-03T12:07:03.641490",
+      "route": "GIG->MCO",
+      "source": "smiles",
+      "miles": 207000
     }
   },
   "best_prices": {
     "GIG-MCO|smiles|business": {
       "miles": 207000,
-      "sent_at": "2026-12-03T00:14:58.552178",
+      "sent_at": "2026-12-03T12:07:03.641490",
       "route": "GIG->MCO",
       "source": "smiles",
       "cabin": "business"

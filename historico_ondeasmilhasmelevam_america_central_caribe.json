@@ -95,6 +95,12 @@
       "route": "GRU->PTY",
       "source": "smiles",
       "miles": 67000
+    },
+    "GRU-PUJ-american-99000-64e89765": {
+      "sent_at": "2026-12-03T12:07:43.785818",
+      "route": "GRU->PUJ",
+      "source": "american",
+      "miles": 99000
     }
   },
   "best_prices": {
@@ -107,7 +113,7 @@
     },
     "GRU-PUJ|american|business": {
       "miles": 99000,
-      "sent_at": "2026-12-02T00:14:28.822250",
+      "sent_at": "2026-12-03T12:07:43.785818",
       "route": "GRU->PUJ",
       "source": "american",
       "cabin": "business"

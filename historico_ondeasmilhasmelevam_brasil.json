@@ -671,6 +671,18 @@
       "route": "GIG->CGH",
       "source": "american_drop",
       "miles": 7500
+    },
+    "GIG-NVT-american-7500-5270d077": {
+      "sent_at": "2026-12-03T12:07:55.334234",
+      "route": "GIG->NVT",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-IGU-american-7500-1fca86bd": {
+      "sent_at": "2026-12-03T12:07:55.334234",
+      "route": "GIG->IGU",
+      "source": "american",
+      "miles": 7500
     }
   },
   "best_prices": {
@@ -725,7 +737,7 @@
     },
     "GIG-IGU|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-02T00:15:52.084391",
+      "sent_at": "2026-12-03T12:07:55.334234",
       "route": "GIG->IGU",
       "source": "american",
       "cabin": "economy"
@@ -781,7 +793,7 @@
     },
     "GIG-NVT|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-03T00:17:00.597919",
+      "sent_at": "2026-12-03T12:07:55.334234",
       "route": "GIG->NVT",
       "source": "american",
       "cabin": "economy"
