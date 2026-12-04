@@ -191,6 +191,18 @@
       "route": "GIG->JFK",
       "source": "smiles",
       "miles": 79000
+    },
+    "GIG-JFK-smiles-223000-b4c929c2": {
+      "sent_at": "2026-12-04T12:07:40.651378",
+      "route": "GIG->JFK",
+      "source": "smiles",
+      "miles": 223000
+    },
+    "GIG-DFW-smiles-254000-347af1e2": {
+      "sent_at": "2026-12-04T12:07:40.651378",
+      "route": "GIG->DFW",
+      "source": "smiles",
+      "miles": 254000
     }
   },
   "best_prices": {
@@ -203,7 +215,7 @@
     },
     "GIG-JFK|smiles|business": {
       "miles": 223000,
-      "sent_at": "2026-12-02T00:13:31.313491",
+      "sent_at": "2026-12-04T12:07:40.651378",
       "route": "GIG->JFK",
       "source": "smiles",
       "cabin": "business"
@@ -217,7 +229,7 @@
     },
     "GIG-DFW|smiles|business": {
       "miles": 254000,
-      "sent_at": "2026-12-04T00:16:27.683699",
+      "sent_at": "2026-12-04T12:07:40.651378",
       "route": "GIG->DFW",
       "source": "smiles",
       "cabin": "business"

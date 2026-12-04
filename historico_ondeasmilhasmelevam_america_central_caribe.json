@@ -119,12 +119,18 @@
       "route": "GRU->PTY",
       "source": "smiles",
       "miles": 67000
+    },
+    "GRU-AUA-american-99000-28bbc307": {
+      "sent_at": "2026-12-04T12:08:17.805582",
+      "route": "GRU->AUA",
+      "source": "american",
+      "miles": 99000
     }
   },
   "best_prices": {
     "GRU-AUA|american|business": {
       "miles": 99000,
-      "sent_at": "2026-12-04T00:17:25.169444",
+      "sent_at": "2026-12-04T12:08:17.805582",
       "route": "GRU->AUA",
       "source": "american",
       "cabin": "business"
