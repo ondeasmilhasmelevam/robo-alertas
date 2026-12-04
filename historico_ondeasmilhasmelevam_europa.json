@@ -2753,6 +2753,24 @@
       "route": "GRU->FRA",
       "source": "flyingblue_drop",
       "miles": 63750
+    },
+    "GRU-MAD-british-20000-f963540e": {
+      "sent_at": "2026-12-04T03:04:23.279910",
+      "route": "GRU->MAD",
+      "source": "british",
+      "miles": 20000
+    },
+    "GRU-LHR-british-55000-cfb8d73c": {
+      "sent_at": "2026-12-04T03:04:24.305466",
+      "route": "GRU->LHR",
+      "source": "british",
+      "miles": 55000
+    },
+    "SCL-LHR-british-60500-27d681c2": {
+      "sent_at": "2026-12-04T03:04:25.427304",
+      "route": "SCL->LHR",
+      "source": "british",
+      "miles": 60500
     }
   },
   "best_prices": {
@@ -2905,7 +2923,7 @@
     },
     "GRU-MAD|british|economy": {
       "miles": 20000,
-      "sent_at": "2026-12-04T00:15:40.043469",
+      "sent_at": "2026-12-04T03:04:23.279910",
       "route": "GRU->MAD",
       "source": "british",
       "cabin": "economy"
@@ -3325,7 +3343,7 @@
     },
     "GRU-LHR|british|premium": {
       "miles": 55000,
-      "sent_at": "2026-12-04T00:15:40.043469",
+      "sent_at": "2026-12-04T03:04:24.305466",
       "route": "GRU->LHR",
       "source": "british",
       "cabin": "premium"
@@ -3367,7 +3385,7 @@
     },
     "SCL-LHR|british|premium": {
       "miles": 60500,
-      "sent_at": "2026-12-04T00:15:40.043469",
+      "sent_at": "2026-12-04T03:04:25.427304",
       "route": "SCL->LHR",
       "source": "british",
       "cabin": "premium"
