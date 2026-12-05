@@ -125,19 +125,31 @@
       "route": "GRU->AUA",
       "source": "american",
       "miles": 99000
+    },
+    "GRU-AUA-american-99000-5cd9c38a": {
+      "sent_at": "2026-12-05T00:17:40.309205",
+      "route": "GRU->AUA",
+      "source": "american",
+      "miles": 99000
+    },
+    "GRU-PUJ-american-99000-aa3f2848": {
+      "sent_at": "2026-12-05T00:17:40.309205",
+      "route": "GRU->PUJ",
+      "source": "american",
+      "miles": 99000
     }
   },
   "best_prices": {
     "GRU-AUA|american|business": {
       "miles": 99000,
-      "sent_at": "2026-12-04T12:08:17.805582",
+      "sent_at": "2026-12-05T00:17:40.309205",
       "route": "GRU->AUA",
       "source": "american",
       "cabin": "business"
     },
     "GRU-PUJ|american|business": {
       "miles": 99000,
-      "sent_at": "2026-12-04T00:17:25.169444",
+      "sent_at": "2026-12-05T00:17:40.309205",
       "route": "GRU->PUJ",
       "source": "american",
       "cabin": "business"
