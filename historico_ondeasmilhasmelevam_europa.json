@@ -3161,6 +3161,36 @@
       "route": "SCL->CDG",
       "source": "virginatlantic_drop",
       "miles": 17000
+    },
+    "GIG-MAD-iberia-20000-228d09f4": {
+      "sent_at": "2026-12-06T03:04:13.426304",
+      "route": "GIG->MAD",
+      "source": "iberia",
+      "miles": 20000
+    },
+    "GRU-MAD-british-20000-5c40de5c": {
+      "sent_at": "2026-12-06T03:04:14.788096",
+      "route": "GRU->MAD",
+      "source": "british",
+      "miles": 20000
+    },
+    "EZE-LHR-british-30500-8a0e322b": {
+      "sent_at": "2026-12-06T03:04:16.035209",
+      "route": "EZE->LHR",
+      "source": "british",
+      "miles": 30500
+    },
+    "GRU-LHR-british-55000-e51d1c06": {
+      "sent_at": "2026-12-06T03:04:17.396952",
+      "route": "GRU->LHR",
+      "source": "british",
+      "miles": 55000
+    },
+    "EZE-LHR-british-77000-7cddc8ac": {
+      "sent_at": "2026-12-06T03:04:18.584849",
+      "route": "EZE->LHR",
+      "source": "british",
+      "miles": 77000
     }
   },
   "best_prices": {
@@ -3229,7 +3259,7 @@
     },
     "EZE-LHR|british|business": {
       "miles": 77000,
-      "sent_at": "2026-12-01T03:01:13.923597",
+      "sent_at": "2026-12-06T03:04:18.584849",
       "route": "EZE->LHR",
       "source": "british",
       "cabin": "business"
@@ -3285,7 +3315,7 @@
     },
     "GRU-MAD|british|economy": {
       "miles": 20000,
-      "sent_at": "2026-12-06T00:10:50.800665",
+      "sent_at": "2026-12-06T03:04:14.788096",
       "route": "GRU->MAD",
       "source": "british",
       "cabin": "economy"
@@ -3516,7 +3546,7 @@
     },
     "EZE-LHR|british|economy": {
       "miles": 30500,
-      "sent_at": "2026-12-06T00:10:50.800665",
+      "sent_at": "2026-12-06T03:04:16.035209",
       "route": "EZE->LHR",
       "source": "british",
       "cabin": "economy"
@@ -3551,7 +3581,7 @@
     },
     "GIG-MAD|iberia|economy": {
       "miles": 20000,
-      "sent_at": "2026-12-05T00:16:05.565847",
+      "sent_at": "2026-12-06T03:04:13.426304",
       "route": "GIG->MAD",
       "source": "iberia",
       "cabin": "economy"
@@ -3614,7 +3644,7 @@
     },
     "GRU-LHR|british|premium": {
       "miles": 55000,
-      "sent_at": "2026-12-06T00:10:50.800665",
+      "sent_at": "2026-12-06T03:04:17.396952",
       "route": "GRU->LHR",
       "source": "british",
       "cabin": "premium"
