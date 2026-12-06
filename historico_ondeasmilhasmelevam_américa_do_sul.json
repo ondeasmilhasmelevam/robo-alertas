@@ -167,6 +167,12 @@
       "route": "GIG->MDZ",
       "source": "smiles",
       "miles": 45000
+    },
+    "GRU-MDZ-smiles-45000-047cbd67": {
+      "sent_at": "2026-12-06T00:02:58.749940",
+      "route": "GRU->MDZ",
+      "source": "smiles",
+      "miles": 45000
     }
   },
   "best_prices": {
@@ -186,7 +192,7 @@
     },
     "GRU-MDZ|smiles|economy": {
       "miles": 45000,
-      "sent_at": "2026-12-01T00:06:29.073939",
+      "sent_at": "2026-12-06T00:02:58.749940",
       "route": "GRU->MDZ",
       "source": "smiles",
       "cabin": "economy"
