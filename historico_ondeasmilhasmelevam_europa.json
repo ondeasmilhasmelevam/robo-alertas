@@ -3359,6 +3359,12 @@
       "route": "BOG->MAD",
       "source": "smiles_drop",
       "miles": 324000
+    },
+    "GRU-MAD-iberia-20000-547d92b8": {
+      "sent_at": "2026-12-07T03:04:10.942107",
+      "route": "GRU->MAD",
+      "source": "iberia",
+      "miles": 20000
     }
   },
   "best_prices": {
@@ -3371,7 +3377,7 @@
     },
     "GRU-MAD|iberia|economy": {
       "miles": 20000,
-      "sent_at": "2026-12-07T00:10:54.031890",
+      "sent_at": "2026-12-07T03:04:10.942107",
       "route": "GRU->MAD",
       "source": "iberia",
       "cabin": "economy"
