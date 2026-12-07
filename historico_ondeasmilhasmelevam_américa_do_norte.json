@@ -269,12 +269,24 @@
       "route": "GIG->JFK",
       "source": "smiles",
       "miles": 79000
+    },
+    "GIG-MCO-smiles-207000-bd43ca2d": {
+      "sent_at": "2026-12-07T00:11:29.472077",
+      "route": "GIG->MCO",
+      "source": "smiles",
+      "miles": 207000
+    },
+    "GIG-JFK-smiles-79000-b4c929c2": {
+      "sent_at": "2026-12-07T00:11:29.472077",
+      "route": "GIG->JFK",
+      "source": "smiles",
+      "miles": 79000
     }
   },
   "best_prices": {
     "GIG-MCO|smiles|business": {
       "miles": 207000,
-      "sent_at": "2026-12-06T00:11:24.616472",
+      "sent_at": "2026-12-07T00:11:29.472077",
       "route": "GIG->MCO",
       "source": "smiles",
       "cabin": "business"
@@ -302,7 +314,7 @@
     },
     "GIG-JFK|smiles|economy": {
       "miles": 79000,
-      "sent_at": "2026-12-06T00:11:24.616472",
+      "sent_at": "2026-12-07T00:11:29.472077",
       "route": "GIG->JFK",
       "source": "smiles",
       "cabin": "economy"
