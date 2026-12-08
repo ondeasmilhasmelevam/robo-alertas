@@ -185,12 +185,18 @@
       "route": "GRU->AUA",
       "source": "american",
       "miles": 99000
+    },
+    "GRU-AUA-american-99000-570630b4": {
+      "sent_at": "2026-12-08T12:07:37.344815",
+      "route": "GRU->AUA",
+      "source": "american",
+      "miles": 99000
     }
   },
   "best_prices": {
     "GRU-AUA|american|business": {
       "miles": 99000,
-      "sent_at": "2026-12-08T00:16:23.060746",
+      "sent_at": "2026-12-08T12:07:37.344815",
       "route": "GRU->AUA",
       "source": "american",
       "cabin": "business"
