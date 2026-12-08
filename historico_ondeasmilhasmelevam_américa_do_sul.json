@@ -173,19 +173,24 @@
       "route": "GRU->MDZ",
       "source": "smiles",
       "miles": 45000
+    },
+    "GRU-MVD-smiles-42000-bbdd2788": {
+      "sent_at": "2026-12-08T00:06:44.491863",
+      "route": "GRU->MVD",
+      "source": "smiles",
+      "miles": 42000
+    },
+    "GIG-MVD-smiles_drop-34000-d41d8cd9": {
+      "sent_at": "2026-12-08T00:06:45.999311",
+      "route": "GIG->MVD",
+      "source": "smiles_drop",
+      "miles": 34000
     }
   },
   "best_prices": {
-    "GRU-AEP|smiles|economy": {
-      "miles": 37000,
-      "sent_at": "2026-12-01T00:06:29.073939",
-      "route": "GRU->AEP",
-      "source": "smiles",
-      "cabin": "economy"
-    },
     "GRU-MVD|smiles|economy": {
       "miles": 42000,
-      "sent_at": "2026-12-05T00:07:06.453715",
+      "sent_at": "2026-12-08T00:06:44.491863",
       "route": "GRU->MVD",
       "source": "smiles",
       "cabin": "economy"
@@ -232,27 +237,6 @@
       "source": "azul",
       "cabin": "economy"
     },
-    "CNF-AEP|smiles|economy": {
-      "miles": 38000,
-      "sent_at": "2026-12-01T00:06:29.073939",
-      "route": "CNF->AEP",
-      "source": "smiles",
-      "cabin": "economy"
-    },
-    "GIG-EZE|smiles_drop|economy": {
-      "miles": 42000,
-      "sent_at": "2026-12-01T00:06:30.593158",
-      "route": "GIG->EZE",
-      "source": "smiles_drop",
-      "cabin": "economy"
-    },
-    "CNF-AEP|smiles_drop|economy": {
-      "miles": 38000,
-      "sent_at": "2026-12-01T00:06:34.060192",
-      "route": "CNF->AEP",
-      "source": "smiles_drop",
-      "cabin": "economy"
-    },
     "CNF-EZE|smiles_drop|economy": {
       "miles": 38000,
       "sent_at": "2026-12-04T00:06:28.153994",
@@ -265,6 +249,13 @@
       "sent_at": "2026-12-05T00:07:06.453715",
       "route": "GIG->MDZ",
       "source": "smiles",
+      "cabin": "economy"
+    },
+    "GIG-MVD|smiles_drop|economy": {
+      "miles": 34000,
+      "sent_at": "2026-12-08T00:06:45.999311",
+      "route": "GIG->MVD",
+      "source": "smiles_drop",
       "cabin": "economy"
     }
   }
