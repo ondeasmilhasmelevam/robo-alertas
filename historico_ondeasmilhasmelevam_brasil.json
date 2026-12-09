@@ -1181,6 +1181,12 @@
       "route": "SDU->GRU",
       "source": "american",
       "miles": 7500
+    },
+    "GIG-CWB-american_drop-7500-d41d8cd9": {
+      "sent_at": "2026-12-09T12:06:55.391747",
+      "route": "GIG->CWB",
+      "source": "american_drop",
+      "miles": 7500
     }
   },
   "best_prices": {
@@ -1377,6 +1383,13 @@
       "miles": 7500,
       "sent_at": "2026-12-08T00:17:27.702551",
       "route": "GIG->FLN",
+      "source": "american_drop",
+      "cabin": "economy"
+    },
+    "GIG-CWB|american_drop|economy": {
+      "miles": 7500,
+      "sent_at": "2026-12-09T12:06:55.391747",
+      "route": "GIG->CWB",
       "source": "american_drop",
       "cabin": "economy"
     }
