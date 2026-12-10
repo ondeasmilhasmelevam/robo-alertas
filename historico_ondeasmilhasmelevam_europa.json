@@ -3749,6 +3749,18 @@
       "route": "GRU->BCN",
       "source": "flyingblue_drop",
       "miles": 63750
+    },
+    "GRU-MAD-british-36750-d25fd4b3": {
+      "sent_at": "2026-12-10T03:00:42.295840",
+      "route": "GRU->MAD",
+      "source": "british",
+      "miles": 36750
+    },
+    "SCL-LHR-british-60500-89a5130c": {
+      "sent_at": "2026-12-10T03:00:43.748162",
+      "route": "SCL->LHR",
+      "source": "british",
+      "miles": 60500
     }
   },
   "best_prices": {
@@ -4083,7 +4095,7 @@
     },
     "GRU-MAD|british|premium": {
       "miles": 36750,
-      "sent_at": "2026-12-10T00:12:23.192697",
+      "sent_at": "2026-12-10T03:00:42.295840",
       "route": "GRU->MAD",
       "source": "british",
       "cabin": "premium"
@@ -4125,7 +4137,7 @@
     },
     "SCL-LHR|british|premium": {
       "miles": 60500,
-      "sent_at": "2026-12-09T00:14:14.401432",
+      "sent_at": "2026-12-10T03:00:43.748162",
       "route": "SCL->LHR",
       "source": "british",
       "cabin": "premium"
