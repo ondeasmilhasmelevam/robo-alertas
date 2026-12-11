@@ -1337,6 +1337,12 @@
       "route": "GIG->GRU",
       "source": "american",
       "miles": 7500
+    },
+    "SDU-BSB-american-7500-84d7d422": {
+      "sent_at": "2026-12-11T12:09:16.124112",
+      "route": "SDU->BSB",
+      "source": "american",
+      "miles": 7500
     }
   },
   "best_prices": {
@@ -1370,7 +1376,7 @@
     },
     "SDU-BSB|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-11T00:13:14.610072",
+      "sent_at": "2026-12-11T12:09:16.124112",
       "route": "SDU->BSB",
       "source": "american",
       "cabin": "economy"
@@ -1471,20 +1477,6 @@
       "sent_at": "2026-12-10T00:14:45.627860",
       "route": "GIG->VCP",
       "source": "american",
-      "cabin": "economy"
-    },
-    "SDU-CNF|american_drop|economy": {
-      "miles": 7500,
-      "sent_at": "2026-12-04T00:18:23.708656",
-      "route": "SDU->CNF",
-      "source": "american_drop",
-      "cabin": "economy"
-    },
-    "GIG-VIX|american_drop|economy": {
-      "miles": 7500,
-      "sent_at": "2026-12-04T00:18:28.088135",
-      "route": "GIG->VIX",
-      "source": "american_drop",
       "cabin": "economy"
     },
     "GIG-VCP|american_drop|economy": {
