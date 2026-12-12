@@ -1,23 +1,5 @@
 {
   "alerts": {
-    "GRU-AEP-smiles-39000-8222e376": {
-      "sent_at": "2026-11-28T00:05:25.869947",
-      "route": "GRU->AEP",
-      "source": "smiles",
-      "miles": 39000
-    },
-    "GIG-MVD-smiles-42000-8222e376": {
-      "sent_at": "2026-11-28T00:05:25.869947",
-      "route": "GIG->MVD",
-      "source": "smiles",
-      "miles": 42000
-    },
-    "GRU-MVD-smiles-48000-8222e376": {
-      "sent_at": "2026-11-28T00:05:25.869947",
-      "route": "GRU->MVD",
-      "source": "smiles",
-      "miles": 48000
-    },
     "GRU-MDZ-smiles-47000-3e4208af": {
       "sent_at": "2026-11-29T00:06:56.049597",
       "route": "GRU->MDZ",
@@ -257,6 +239,18 @@
       "route": "GRU->MDZ",
       "source": "smiles",
       "miles": 45000
+    },
+    "GIG-AEP-smiles-39000-2a7f2b64": {
+      "sent_at": "2026-12-12T00:07:30.787769",
+      "route": "GIG->AEP",
+      "source": "smiles",
+      "miles": 39000
+    },
+    "GRU-AEP-smiles-41000-3aba6344": {
+      "sent_at": "2026-12-12T00:07:30.787769",
+      "route": "GRU->AEP",
+      "source": "smiles",
+      "miles": 41000
     }
   },
   "best_prices": {
@@ -274,24 +268,10 @@
       "source": "smiles",
       "cabin": "economy"
     },
-    "GIG-EZE|smiles|economy": {
-      "miles": 38000,
-      "sent_at": "2026-12-04T00:06:26.636539",
-      "route": "GIG->EZE",
-      "source": "smiles",
-      "cabin": "economy"
-    },
     "GIG-MVD|smiles|economy": {
       "miles": 30000,
       "sent_at": "2026-12-09T00:05:58.269543",
       "route": "GIG->MVD",
-      "source": "smiles",
-      "cabin": "economy"
-    },
-    "GIG-AEP|smiles|economy": {
-      "miles": 38000,
-      "sent_at": "2026-12-05T00:07:06.453715",
-      "route": "GIG->AEP",
       "source": "smiles",
       "cabin": "economy"
     },
@@ -300,20 +280,6 @@
       "sent_at": "2026-12-10T00:05:02.677665",
       "route": "CNF->EZE",
       "source": "smiles",
-      "cabin": "economy"
-    },
-    "CNF-MVD|azul|economy": {
-      "miles": 52000,
-      "sent_at": "2026-12-04T00:06:26.636539",
-      "route": "CNF->MVD",
-      "source": "azul",
-      "cabin": "economy"
-    },
-    "CNF-EZE|smiles_drop|economy": {
-      "miles": 38000,
-      "sent_at": "2026-12-04T00:06:28.153994",
-      "route": "CNF->EZE",
-      "source": "smiles_drop",
       "cabin": "economy"
     },
     "GIG-MDZ|smiles|economy": {
@@ -339,7 +305,7 @@
     },
     "GRU-AEP|smiles|economy": {
       "miles": 41000,
-      "sent_at": "2026-12-11T00:03:37.932491",
+      "sent_at": "2026-12-12T00:07:30.787769",
       "route": "GRU->AEP",
       "source": "smiles",
       "cabin": "economy"
