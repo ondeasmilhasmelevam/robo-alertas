@@ -3173,6 +3173,30 @@
       "route": "GRU->CDG",
       "source": "flyingblue_drop",
       "miles": 63750
+    },
+    "GRU-MAD-british-36750-ebb77ce6": {
+      "sent_at": "2026-12-12T03:01:29.664978",
+      "route": "GRU->MAD",
+      "source": "british",
+      "miles": 36750
+    },
+    "GRU-LHR-british-55000-1563bd29": {
+      "sent_at": "2026-12-12T03:01:30.844345",
+      "route": "GRU->LHR",
+      "source": "british",
+      "miles": 55000
+    },
+    "EZE-LHR-british-60500-36721bec": {
+      "sent_at": "2026-12-12T03:01:31.871971",
+      "route": "EZE->LHR",
+      "source": "british",
+      "miles": 60500
+    },
+    "EZE-LHR-british-77000-0c4029db": {
+      "sent_at": "2026-12-12T03:01:32.897474",
+      "route": "EZE->LHR",
+      "source": "british",
+      "miles": 77000
     }
   },
   "best_prices": {
@@ -3227,7 +3251,7 @@
     },
     "EZE-LHR|british|business": {
       "miles": 77000,
-      "sent_at": "2026-12-12T00:13:47.854458",
+      "sent_at": "2026-12-12T03:01:32.897474",
       "route": "EZE->LHR",
       "source": "british",
       "cabin": "business"
@@ -3423,14 +3447,14 @@
     },
     "GRU-MAD|british|premium": {
       "miles": 36750,
-      "sent_at": "2026-12-12T00:13:47.854458",
+      "sent_at": "2026-12-12T03:01:29.664978",
       "route": "GRU->MAD",
       "source": "british",
       "cabin": "premium"
     },
     "GRU-LHR|british|premium": {
       "miles": 55000,
-      "sent_at": "2026-12-12T00:13:47.854458",
+      "sent_at": "2026-12-12T03:01:30.844345",
       "route": "GRU->LHR",
       "source": "british",
       "cabin": "premium"
@@ -3451,7 +3475,7 @@
     },
     "EZE-LHR|british|premium": {
       "miles": 60500,
-      "sent_at": "2026-12-11T03:04:04.562196",
+      "sent_at": "2026-12-12T03:01:31.871971",
       "route": "EZE->LHR",
       "source": "british",
       "cabin": "premium"
