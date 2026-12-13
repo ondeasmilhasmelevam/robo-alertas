@@ -251,6 +251,12 @@
       "route": "GRU->AEP",
       "source": "smiles",
       "miles": 41000
+    },
+    "GRU-AEP-smiles-41000-9eaae616": {
+      "sent_at": "2026-12-13T00:04:15.104400",
+      "route": "GRU->AEP",
+      "source": "smiles",
+      "miles": 41000
     }
   },
   "best_prices": {
@@ -305,7 +311,7 @@
     },
     "GRU-AEP|smiles|economy": {
       "miles": 41000,
-      "sent_at": "2026-12-12T00:07:30.787769",
+      "sent_at": "2026-12-13T00:04:15.104400",
       "route": "GRU->AEP",
       "source": "smiles",
       "cabin": "economy"
