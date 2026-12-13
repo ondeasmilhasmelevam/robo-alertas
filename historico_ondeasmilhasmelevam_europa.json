@@ -2945,6 +2945,12 @@
       "route": "EZE->LHR",
       "source": "british",
       "miles": 60500
+    },
+    "LIM-MAD-iberia-20000-8020c2b1": {
+      "sent_at": "2026-12-13T03:04:40.141561",
+      "route": "LIM->MAD",
+      "source": "iberia",
+      "miles": 20000
     }
   },
   "best_prices": {
@@ -3332,6 +3338,13 @@
       "route": "GRU->CDG",
       "source": "flyingblue_drop",
       "cabin": "business"
+    },
+    "LIM-MAD|iberia|economy": {
+      "miles": 20000,
+      "sent_at": "2026-12-13T03:04:40.141561",
+      "route": "LIM->MAD",
+      "source": "iberia",
+      "cabin": "economy"
     }
   }
 }
