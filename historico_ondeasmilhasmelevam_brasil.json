@@ -1,107 +1,5 @@
 {
   "alerts": {
-    "GIG-VIX-american-7500-3e4208af": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "GIG->VIX",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-VIX-smiles-11200-3e4208af": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "GIG->VIX",
-      "source": "smiles",
-      "miles": 11200
-    },
-    "SDU-CGH-american-7500-9509eed7": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "SDU->CGH",
-      "source": "american",
-      "miles": 7500
-    },
-    "SDU-BSB-american-7500-9509eed7": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "SDU->BSB",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-NAT-american-7500-3e4208af": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "GIG->NAT",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-IGU-american-7500-b2ce5a70": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "GIG->IGU",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-GRU-american-7500-89e2445f": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "GIG->GRU",
-      "source": "american",
-      "miles": 7500
-    },
-    "SDU-CNF-american-7500-89e2445f": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "SDU->CNF",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-CGH-american-7500-a46a827d": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "GIG->CGH",
-      "source": "american",
-      "miles": 7500
-    },
-    "SDU-SSA-american-7500-89e2445f": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "SDU->SSA",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-FOR-american-7500-89e2445f": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "GIG->FOR",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-NVT-american-7500-89e2445f": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "GIG->NVT",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-SSA-american-7500-f8ea476f": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "GIG->SSA",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-CWB-american-7500-f8ea476f": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "GIG->CWB",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-POA-american-7500-f8ea476f": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "GIG->POA",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-AJU-american-7500-f8ea476f": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "GIG->AJU",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-CNF-american-7500-f8ea476f": {
-      "sent_at": "2026-11-29T12:09:08.821541",
-      "route": "GIG->CNF",
-      "source": "american",
-      "miles": 7500
-    },
     "GIG-FLN-american-7500-f8ea476f": {
       "sent_at": "2026-11-30T00:19:13.967519",
       "route": "GIG->FLN",
@@ -1529,19 +1427,85 @@
       "route": "GIG->CNF",
       "source": "american_drop",
       "miles": 7500
+    },
+    "GIG-IGU-american-7500-c386f036": {
+      "sent_at": "2026-12-14T00:12:37.187729",
+      "route": "GIG->IGU",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-GRU-american-7500-d93bb8ea": {
+      "sent_at": "2026-12-14T00:12:37.187729",
+      "route": "GIG->GRU",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-GYN-american-7500-d93bb8ea": {
+      "sent_at": "2026-12-14T00:12:37.187729",
+      "route": "GIG->GYN",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-BSB-american-7500-d93bb8ea": {
+      "sent_at": "2026-12-14T00:12:37.187729",
+      "route": "GIG->BSB",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-CGH-american-7500-d93bb8ea": {
+      "sent_at": "2026-12-14T00:12:37.187729",
+      "route": "GIG->CGH",
+      "source": "american",
+      "miles": 7500
+    },
+    "SDU-CGH-american-7500-d93bb8ea": {
+      "sent_at": "2026-12-14T00:12:37.187729",
+      "route": "SDU->CGH",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-VCP-american-7500-d93bb8ea": {
+      "sent_at": "2026-12-14T00:12:37.187729",
+      "route": "GIG->VCP",
+      "source": "american",
+      "miles": 7500
+    },
+    "SDU-BSB-american-7500-d93bb8ea": {
+      "sent_at": "2026-12-14T00:12:37.187729",
+      "route": "SDU->BSB",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-POA-american-7500-c386f036": {
+      "sent_at": "2026-12-14T00:12:37.187729",
+      "route": "GIG->POA",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-CWB-american-7500-c386f036": {
+      "sent_at": "2026-12-14T00:12:37.187729",
+      "route": "GIG->CWB",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-MAO-american-7500-c386f036": {
+      "sent_at": "2026-12-14T00:12:37.187729",
+      "route": "GIG->MAO",
+      "source": "american",
+      "miles": 7500
     }
   },
   "best_prices": {
     "SDU-CGH|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-13T00:13:51.859167",
+      "sent_at": "2026-12-14T00:12:37.187729",
       "route": "SDU->CGH",
       "source": "american",
       "cabin": "economy"
     },
     "GIG-CWB|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-13T00:13:51.859167",
+      "sent_at": "2026-12-14T00:12:37.187729",
       "route": "GIG->CWB",
       "source": "american",
       "cabin": "economy"
@@ -1555,21 +1519,21 @@
     },
     "GIG-GRU|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-13T00:13:51.859167",
+      "sent_at": "2026-12-14T00:12:37.187729",
       "route": "GIG->GRU",
       "source": "american",
       "cabin": "economy"
     },
     "SDU-BSB|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-13T00:13:51.859167",
+      "sent_at": "2026-12-14T00:12:37.187729",
       "route": "SDU->BSB",
       "source": "american",
       "cabin": "economy"
     },
     "GIG-POA|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-13T00:13:51.859167",
+      "sent_at": "2026-12-14T00:12:37.187729",
       "route": "GIG->POA",
       "source": "american",
       "cabin": "economy"
@@ -1583,14 +1547,14 @@
     },
     "GIG-IGU|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-13T00:13:51.859167",
+      "sent_at": "2026-12-14T00:12:37.187729",
       "route": "GIG->IGU",
       "source": "american",
       "cabin": "economy"
     },
     "GIG-CGH|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-13T00:13:51.859167",
+      "sent_at": "2026-12-14T00:12:37.187729",
       "route": "GIG->CGH",
       "source": "american",
       "cabin": "economy"
@@ -1618,21 +1582,21 @@
     },
     "GIG-MAO|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-13T00:13:51.859167",
+      "sent_at": "2026-12-14T00:12:37.187729",
       "route": "GIG->MAO",
       "source": "american",
       "cabin": "economy"
     },
     "GIG-GYN|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-13T00:13:51.859167",
+      "sent_at": "2026-12-14T00:12:37.187729",
       "route": "GIG->GYN",
       "source": "american",
       "cabin": "economy"
     },
     "GIG-BSB|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-13T00:13:51.859167",
+      "sent_at": "2026-12-14T00:12:37.187729",
       "route": "GIG->BSB",
       "source": "american",
       "cabin": "economy"
@@ -1646,7 +1610,7 @@
     },
     "GIG-VCP|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-13T00:13:51.859167",
+      "sent_at": "2026-12-14T00:12:37.187729",
       "route": "GIG->VCP",
       "source": "american",
       "cabin": "economy"
