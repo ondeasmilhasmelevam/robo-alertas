@@ -2807,6 +2807,18 @@
       "route": "BOG->MAD",
       "source": "smiles_drop",
       "miles": 363000
+    },
+    "FOR-MAD-iberia-59000-e565e15f": {
+      "sent_at": "2026-12-14T03:03:19.633577",
+      "route": "FOR->MAD",
+      "source": "iberia",
+      "miles": 59000
+    },
+    "EZE-MAD-iberia-60500-8aff1df0": {
+      "sent_at": "2026-12-14T03:03:20.820311",
+      "route": "EZE->MAD",
+      "source": "iberia",
+      "miles": 60500
     }
   },
   "best_prices": {
@@ -3092,7 +3104,7 @@
     },
     "EZE-MAD|iberia|business": {
       "miles": 60500,
-      "sent_at": "2026-12-08T00:14:57.628450",
+      "sent_at": "2026-12-14T03:03:20.820311",
       "route": "EZE->MAD",
       "source": "iberia",
       "cabin": "business"
