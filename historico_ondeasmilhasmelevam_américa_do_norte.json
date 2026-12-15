@@ -371,6 +371,12 @@
       "route": "GIG->YYZ",
       "source": "smiles",
       "miles": 247000
+    },
+    "GIG-DFW-smiles-254000-ca51f1ea": {
+      "sent_at": "2026-12-15T00:09:57.079285",
+      "route": "GIG->DFW",
+      "source": "smiles",
+      "miles": 254000
     }
   },
   "best_prices": {
@@ -397,7 +403,7 @@
     },
     "GIG-DFW|smiles|business": {
       "miles": 254000,
-      "sent_at": "2026-12-14T00:10:58.717123",
+      "sent_at": "2026-12-15T00:09:57.079285",
       "route": "GIG->DFW",
       "source": "smiles",
       "cabin": "business"
