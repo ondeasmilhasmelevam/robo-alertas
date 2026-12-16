@@ -2117,6 +2117,12 @@
       "route": "BOG->ZRH",
       "source": "aeroplan_drop",
       "miles": 80000
+    },
+    "LIM-MAD-iberia-36750-57cc1b80": {
+      "sent_at": "2026-12-16T03:01:42.888105",
+      "route": "LIM->MAD",
+      "source": "iberia",
+      "miles": 36750
     }
   },
   "best_prices": {
@@ -2420,6 +2426,13 @@
       "route": "BOG->ZRH",
       "source": "aeroplan_drop",
       "cabin": "business"
+    },
+    "LIM-MAD|iberia|premium": {
+      "miles": 36750,
+      "sent_at": "2026-12-16T03:01:42.888105",
+      "route": "LIM->MAD",
+      "source": "iberia",
+      "cabin": "premium"
     }
   }
 }
