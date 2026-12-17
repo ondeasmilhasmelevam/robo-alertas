@@ -347,6 +347,36 @@
       "route": "GIG->MCO",
       "source": "smiles_drop",
       "miles": 207000
+    },
+    "GIG-MIA-smiles-194000-a401d2d9": {
+      "sent_at": "2026-12-17T00:11:43.092999",
+      "route": "GIG->MIA",
+      "source": "smiles",
+      "miles": 194000
+    },
+    "GIG-YYZ-smiles-247000-6bf4412c": {
+      "sent_at": "2026-12-17T00:11:43.092999",
+      "route": "GIG->YYZ",
+      "source": "smiles",
+      "miles": 247000
+    },
+    "GIG-JFK-smiles-79000-a401d2d9": {
+      "sent_at": "2026-12-17T00:11:43.092999",
+      "route": "GIG->JFK",
+      "source": "smiles",
+      "miles": 79000
+    },
+    "GIG-JFK-smiles_drop-79000-d41d8cd9": {
+      "sent_at": "2026-12-17T00:11:45.007211",
+      "route": "GIG->JFK",
+      "source": "smiles_drop",
+      "miles": 79000
+    },
+    "GIG-JFK-smiles_drop-223000-d41d8cd9": {
+      "sent_at": "2026-12-17T00:11:48.671720",
+      "route": "GIG->JFK",
+      "source": "smiles_drop",
+      "miles": 223000
     }
   },
   "best_prices": {
@@ -366,7 +396,7 @@
     },
     "GIG-YYZ|smiles|business": {
       "miles": 247000,
-      "sent_at": "2026-12-16T00:13:51.151308",
+      "sent_at": "2026-12-17T00:11:43.092999",
       "route": "GIG->YYZ",
       "source": "smiles",
       "cabin": "business"
@@ -380,7 +410,7 @@
     },
     "GIG-JFK|smiles|economy": {
       "miles": 79000,
-      "sent_at": "2026-12-15T12:05:54.520583",
+      "sent_at": "2026-12-17T00:11:43.092999",
       "route": "GIG->JFK",
       "source": "smiles",
       "cabin": "economy"
@@ -389,6 +419,27 @@
       "miles": 207000,
       "sent_at": "2026-12-16T12:05:00.889664",
       "route": "GIG->MCO",
+      "source": "smiles_drop",
+      "cabin": "business"
+    },
+    "GIG-MIA|smiles|business": {
+      "miles": 194000,
+      "sent_at": "2026-12-17T00:11:43.092999",
+      "route": "GIG->MIA",
+      "source": "smiles",
+      "cabin": "business"
+    },
+    "GIG-JFK|smiles_drop|economy": {
+      "miles": 79000,
+      "sent_at": "2026-12-17T00:11:45.007211",
+      "route": "GIG->JFK",
+      "source": "smiles_drop",
+      "cabin": "economy"
+    },
+    "GIG-JFK|smiles_drop|business": {
+      "miles": 223000,
+      "sent_at": "2026-12-17T00:11:48.671720",
+      "route": "GIG->JFK",
       "source": "smiles_drop",
       "cabin": "business"
     }

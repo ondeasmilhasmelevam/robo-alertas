@@ -1,11 +1,5 @@
 {
   "alerts": {
-    "GIG-AEP-smiles-38000-888f202a": {
-      "sent_at": "2026-12-03T00:04:40.346189",
-      "route": "GIG->AEP",
-      "source": "smiles",
-      "miles": 38000
-    },
     "GIG-MVD-smiles-30000-888f202a": {
       "sent_at": "2026-12-04T00:06:26.636539",
       "route": "GIG->MVD",
@@ -203,6 +197,18 @@
       "route": "GIG->AEP",
       "source": "smiles",
       "miles": 39000
+    },
+    "GIG-ROS-smiles-28000-51d37fec": {
+      "sent_at": "2026-12-17T00:04:50.658337",
+      "route": "GIG->ROS",
+      "source": "smiles",
+      "miles": 28000
+    },
+    "GIG-ROS-smiles_drop-28000-d41d8cd9": {
+      "sent_at": "2026-12-17T00:04:52.233800",
+      "route": "GIG->ROS",
+      "source": "smiles_drop",
+      "miles": 28000
     }
   },
   "best_prices": {
@@ -227,20 +233,6 @@
       "source": "smiles",
       "cabin": "economy"
     },
-    "CNF-AEP|smiles_drop|economy": {
-      "miles": 39000,
-      "sent_at": "2026-12-09T00:06:03.003936",
-      "route": "CNF->AEP",
-      "source": "smiles_drop",
-      "cabin": "economy"
-    },
-    "GRU-MVD|smiles_drop|economy": {
-      "miles": 44000,
-      "sent_at": "2026-12-09T00:06:06.274832",
-      "route": "GRU->MVD",
-      "source": "smiles_drop",
-      "cabin": "economy"
-    },
     "GRU-AEP|smiles_drop|economy": {
       "miles": 41000,
       "sent_at": "2026-12-10T00:05:04.143511",
@@ -260,6 +252,20 @@
       "sent_at": "2026-12-16T00:06:00.397100",
       "route": "GIG->AEP",
       "source": "smiles",
+      "cabin": "economy"
+    },
+    "GIG-ROS|smiles|economy": {
+      "miles": 28000,
+      "sent_at": "2026-12-17T00:04:50.658337",
+      "route": "GIG->ROS",
+      "source": "smiles",
+      "cabin": "economy"
+    },
+    "GIG-ROS|smiles_drop|economy": {
+      "miles": 28000,
+      "sent_at": "2026-12-17T00:04:52.233800",
+      "route": "GIG->ROS",
+      "source": "smiles_drop",
       "cabin": "economy"
     }
   }
