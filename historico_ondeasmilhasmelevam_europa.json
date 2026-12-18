@@ -1877,6 +1877,12 @@
       "route": "SCL->LHR",
       "source": "british",
       "miles": 60500
+    },
+    "EZE-MAD-iberia-44000-a7c95978": {
+      "sent_at": "2026-12-18T03:03:13.069458",
+      "route": "EZE->MAD",
+      "source": "iberia",
+      "miles": 44000
     }
   },
   "best_prices": {
@@ -2131,6 +2137,13 @@
       "route": "LIM->MAD",
       "source": "american",
       "cabin": "business"
+    },
+    "EZE-MAD|iberia|premium": {
+      "miles": 44000,
+      "sent_at": "2026-12-18T03:03:13.069458",
+      "route": "EZE->MAD",
+      "source": "iberia",
+      "cabin": "premium"
     }
   }
 }
