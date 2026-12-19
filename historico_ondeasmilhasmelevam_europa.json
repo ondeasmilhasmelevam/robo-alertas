@@ -1685,6 +1685,12 @@
       "route": "BOG->MAD",
       "source": "aeroplan_drop",
       "miles": 80000
+    },
+    "REC-MAD-iberia-59000-d8537d7e": {
+      "sent_at": "2026-12-19T03:02:53.519397",
+      "route": "REC->MAD",
+      "source": "iberia",
+      "miles": 59000
     }
   },
   "best_prices": {
@@ -1959,6 +1965,13 @@
       "sent_at": "2026-12-19T00:09:54.946960",
       "route": "BOG->MAD",
       "source": "aeroplan_drop",
+      "cabin": "business"
+    },
+    "REC-MAD|iberia|business": {
+      "miles": 59000,
+      "sent_at": "2026-12-19T03:02:53.519397",
+      "route": "REC->MAD",
+      "source": "iberia",
       "cabin": "business"
     }
   }

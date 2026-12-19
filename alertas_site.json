@@ -3916,22 +3916,22 @@
   "programa": "Avios",
   "companhia": "Iberia",
   "cabine": "Executiva",
-  "milhas_ida": 40500,
-  "taxa_ida": 9659.0,
+  "milhas_ida": 59000,
+  "taxa_ida": 9595.0,
   "datas_ida": [
    {
-    "ano": 2026,
-    "mes": 12,
-    "dias": "11 (1)"
+    "ano": 2027,
+    "mes": 8,
+    "dias": "28 (1)"
    }
   ],
-  "milhas_volta": 59000,
-  "taxa_volta": 10542.0,
+  "milhas_volta": 40500,
+  "taxa_volta": 11440.0,
   "datas_volta": [
    {
     "ano": 2027,
-    "mes": 9,
-    "dias": "1 (1), 13 (1)"
+    "mes": 1,
+    "dias": "13 (1), 14 (1)"
    }
   ],
   "data": "2026-12-07T00:13:20.497893Z",
@@ -4026,226 +4026,6 @@
   ],
   "data": "2026-12-07T00:13:20.497893Z",
   "total_milhas": 148000,
-  "fonte": "robo-alertas"
- },
- {
-  "id": "REC-MAD-british-business",
-  "origem_iata": "REC",
-  "destino_iata": "MAD",
-  "programa_id": "british",
-  "programa": "Executive Club",
-  "companhia": "British Airways",
-  "cabine": "Executiva",
-  "milhas_ida": 40500,
-  "taxa_ida": 10420.0,
-  "datas_ida": [
-   {
-    "ano": 2027,
-    "mes": 11,
-    "dias": "23 (1), 27 (1)"
-   },
-   {
-    "ano": 2027,
-    "mes": 12,
-    "dias": "6 (2)"
-   }
-  ],
-  "milhas_volta": 40500,
-  "taxa_volta": 11330.0,
-  "datas_volta": [
-   {
-    "ano": 2027,
-    "mes": 1,
-    "dias": "29 (1)"
-   }
-  ],
-  "data": "2026-12-05T00:18:29.216530Z",
-  "total_milhas": 81000,
-  "fonte": "robo-alertas"
- },
- {
-  "id": "GIG-MDZ-smiles-economy",
-  "origem_iata": "GIG",
-  "destino_iata": "MDZ",
-  "programa_id": "smiles",
-  "programa": "Smiles",
-  "companhia": "GOL",
-  "cabine": "Econômica",
-  "milhas_ida": 45000,
-  "taxa_ida": 10452.0,
-  "datas_ida": [
-   {
-    "ano": 2026,
-    "mes": 12,
-    "dias": "10"
-   }
-  ],
-  "milhas_volta": 42000,
-  "taxa_volta": 49047.0,
-  "datas_volta": [
-   {
-    "ano": 2027,
-    "mes": 1,
-    "dias": "23, 24, 25, 27, 30"
-   },
-   {
-    "ano": 2027,
-    "mes": 2,
-    "dias": "16, 18, 19, 26"
-   },
-   {
-    "ano": 2027,
-    "mes": 3,
-    "dias": "2, 5, 14, 19, 23, 30"
-   },
-   {
-    "ano": 2027,
-    "mes": 4,
-    "dias": "1, 2, 6, 15, 16, 20, 22, 29, 30"
-   },
-   {
-    "ano": 2027,
-    "mes": 5,
-    "dias": "13, 16, 20"
-   },
-   {
-    "ano": 2027,
-    "mes": 6,
-    "dias": "3, 10"
-   },
-   {
-    "ano": 2027,
-    "mes": 8,
-    "dias": "10, 12, 13, 17, 19, 26, 27"
-   },
-   {
-    "ano": 2027,
-    "mes": 9,
-    "dias": "2, 9, 10, 16, 17, 23, 24"
-   },
-   {
-    "ano": 2027,
-    "mes": 10,
-    "dias": "21"
-   }
-  ],
-  "data": "2026-12-05T00:18:29.216530Z",
-  "total_milhas": 87000,
-  "fonte": "robo-alertas"
- },
- {
-  "id": "LIM-MAD-american-business",
-  "origem_iata": "LIM",
-  "destino_iata": "MAD",
-  "programa_id": "american",
-  "programa": "AAdvantage",
-  "companhia": "American Airlines",
-  "cabine": "Executiva",
-  "milhas_ida": 67500,
-  "taxa_ida": 14434.0,
-  "datas_ida": [
-   {
-    "ano": 2026,
-    "mes": 12,
-    "dias": "23 (1)"
-   }
-  ],
-  "milhas_volta": 67500,
-  "taxa_volta": 13910.0,
-  "datas_volta": [
-   {
-    "ano": 2026,
-    "mes": 12,
-    "dias": "29 (2)"
-   },
-   {
-    "ano": 2027,
-    "mes": 1,
-    "dias": "2 (1), 12 (1)"
-   },
-   {
-    "ano": 2027,
-    "mes": 2,
-    "dias": "3 (1)"
-   },
-   {
-    "ano": 2027,
-    "mes": 8,
-    "dias": "20 (1), 21 (2), 24 (1), 28 (1)"
-   }
-  ],
-  "data": "2026-12-05T00:18:29.216530Z",
-  "total_milhas": 135000,
-  "fonte": "robo-alertas"
- },
- {
-  "id": "GIG-FRA-aeroplan-business",
-  "origem_iata": "GIG",
-  "destino_iata": "FRA",
-  "programa_id": "aeroplan",
-  "programa": "Aeroplan",
-  "companhia": "Air Canada",
-  "cabine": "Executiva",
-  "milhas_ida": 80000,
-  "taxa_ida": 8550.0,
-  "datas_ida": [
-   {
-    "ano": 2026,
-    "mes": 12,
-    "dias": "9 (4)"
-   }
-  ],
-  "milhas_volta": 80000,
-  "taxa_volta": 25520.0,
-  "datas_volta": [
-   {
-    "ano": 2026,
-    "mes": 12,
-    "dias": "14 (4), 15 (4)"
-   },
-   {
-    "ano": 2027,
-    "mes": 1,
-    "dias": "12, 13"
-   }
-  ],
-  "data": "2026-12-05T00:18:29.216530Z",
-  "total_milhas": 160000,
-  "fonte": "robo-alertas"
- },
- {
-  "id": "GIG-MIA-smiles-business",
-  "origem_iata": "GIG",
-  "destino_iata": "MIA",
-  "programa_id": "smiles",
-  "programa": "Smiles",
-  "companhia": "GOL",
-  "cabine": "Executiva",
-  "milhas_ida": 194000,
-  "taxa_ida": 0.0,
-  "datas_ida": [
-   {
-    "ano": 2026,
-    "mes": 12,
-    "dias": "17"
-   }
-  ],
-  "milhas_volta": 271000,
-  "taxa_volta": 0.0,
-  "datas_volta": [
-   {
-    "ano": 2026,
-    "mes": 12,
-    "dias": "31 (2)"
-   },
-   {
-    "ano": 2027,
-    "mes": 1,
-    "dias": "1 (2), 8 (3)"
-   }
-  ],
-  "data": "2026-12-05T00:18:29.216530Z",
-  "total_milhas": 465000,
   "fonte": "robo-alertas"
  }
 ]
