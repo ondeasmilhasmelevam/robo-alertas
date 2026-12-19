@@ -233,6 +233,12 @@
       "route": "CNF->EZE",
       "source": "smiles_drop",
       "miles": 39000
+    },
+    "GIG-ROS-smiles_drop-29000-d41d8cd9": {
+      "sent_at": "2026-12-19T00:02:29.546682",
+      "route": "GIG->ROS",
+      "source": "smiles_drop",
+      "miles": 29000
     }
   },
   "best_prices": {
