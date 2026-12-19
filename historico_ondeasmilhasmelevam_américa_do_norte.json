@@ -1,53 +1,5 @@
 {
   "alerts": {
-    "GIG-MIA-smiles-194000-8558d614": {
-      "sent_at": "2026-12-05T00:16:43.306817",
-      "route": "GIG->MIA",
-      "source": "smiles",
-      "miles": 194000
-    },
-    "GIG-MCO-smiles-207000-4855f222": {
-      "sent_at": "2026-12-05T00:16:43.306817",
-      "route": "GIG->MCO",
-      "source": "smiles",
-      "miles": 207000
-    },
-    "GIG-JFK-smiles-223000-e8d1bae9": {
-      "sent_at": "2026-12-05T00:16:43.306817",
-      "route": "GIG->JFK",
-      "source": "smiles",
-      "miles": 223000
-    },
-    "GIG-DFW-smiles-254000-bfb90562": {
-      "sent_at": "2026-12-05T00:16:43.306817",
-      "route": "GIG->DFW",
-      "source": "smiles",
-      "miles": 254000
-    },
-    "GIG-JFK-smiles-79000-09d2c92a": {
-      "sent_at": "2026-12-05T00:16:43.306817",
-      "route": "GIG->JFK",
-      "source": "smiles",
-      "miles": 79000
-    },
-    "GIG-MIA-smiles_drop-194000-d41d8cd9": {
-      "sent_at": "2026-12-05T00:16:44.725182",
-      "route": "GIG->MIA",
-      "source": "smiles_drop",
-      "miles": 194000
-    },
-    "GIG-JFK-smiles-223000-565b9c3c": {
-      "sent_at": "2026-12-05T12:03:38.440539",
-      "route": "GIG->JFK",
-      "source": "smiles",
-      "miles": 223000
-    },
-    "GIG-DFW-smiles-254000-a4570a6c": {
-      "sent_at": "2026-12-05T12:03:38.440539",
-      "route": "GIG->DFW",
-      "source": "smiles",
-      "miles": 254000
-    },
     "GIG-MCO-smiles-207000-0a11c758": {
       "sent_at": "2026-12-06T00:11:24.616472",
       "route": "GIG->MCO",
@@ -371,6 +323,12 @@
       "route": "GIG->JFK",
       "source": "smiles",
       "miles": 79000
+    },
+    "GIG-DFW-smiles-254000-9cf1eb1d": {
+      "sent_at": "2026-12-19T12:06:49.921782",
+      "route": "GIG->DFW",
+      "source": "smiles",
+      "miles": 254000
     }
   },
   "best_prices": {
@@ -397,7 +355,7 @@
     },
     "GIG-DFW|smiles|business": {
       "miles": 254000,
-      "sent_at": "2026-12-19T00:10:29.772222",
+      "sent_at": "2026-12-19T12:06:49.921782",
       "route": "GIG->DFW",
       "source": "smiles",
       "cabin": "business"
