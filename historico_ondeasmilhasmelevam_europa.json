@@ -1361,6 +1361,12 @@
       "route": "BOG->CDG",
       "source": "aeroplan_drop",
       "miles": 80000
+    },
+    "EZE-MAD-iberia-24000-00e4f868": {
+      "sent_at": "2026-12-20T03:02:16.777528",
+      "route": "EZE->MAD",
+      "source": "iberia",
+      "miles": 24000
     }
   },
   "best_prices": {
@@ -1601,6 +1607,13 @@
       "route": "BOG->CDG",
       "source": "aeroplan_drop",
       "cabin": "business"
+    },
+    "EZE-MAD|iberia|economy": {
+      "miles": 24000,
+      "sent_at": "2026-12-20T03:02:16.777528",
+      "route": "EZE->MAD",
+      "source": "iberia",
+      "cabin": "economy"
     }
   }
 }
