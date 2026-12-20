@@ -1,23 +1,5 @@
 {
   "alerts": {
-    "GIG-MCO-smiles-207000-0a11c758": {
-      "sent_at": "2026-12-06T00:11:24.616472",
-      "route": "GIG->MCO",
-      "source": "smiles",
-      "miles": 207000
-    },
-    "GIG-DFW-smiles-254000-540a2168": {
-      "sent_at": "2026-12-06T00:11:24.616472",
-      "route": "GIG->DFW",
-      "source": "smiles",
-      "miles": 254000
-    },
-    "GIG-JFK-smiles-79000-6589e836": {
-      "sent_at": "2026-12-06T00:11:24.616472",
-      "route": "GIG->JFK",
-      "source": "smiles",
-      "miles": 79000
-    },
     "GIG-MCO-smiles-207000-bd43ca2d": {
       "sent_at": "2026-12-07T00:11:29.472077",
       "route": "GIG->MCO",
@@ -329,12 +311,30 @@
       "route": "GIG->DFW",
       "source": "smiles",
       "miles": 254000
+    },
+    "GIG-MCO-smiles-207000-b8d9c6b0": {
+      "sent_at": "2026-12-20T00:14:58.338857",
+      "route": "GIG->MCO",
+      "source": "smiles",
+      "miles": 207000
+    },
+    "GIG-YYZ-smiles-247000-c34e900e": {
+      "sent_at": "2026-12-20T00:14:58.338857",
+      "route": "GIG->YYZ",
+      "source": "smiles",
+      "miles": 247000
+    },
+    "GIG-JFK-smiles-79000-f7ac2b78": {
+      "sent_at": "2026-12-20T00:14:58.338857",
+      "route": "GIG->JFK",
+      "source": "smiles",
+      "miles": 79000
     }
   },
   "best_prices": {
     "GIG-MCO|smiles|business": {
       "miles": 207000,
-      "sent_at": "2026-12-19T00:10:29.772222",
+      "sent_at": "2026-12-20T00:14:58.338857",
       "route": "GIG->MCO",
       "source": "smiles",
       "cabin": "business"
@@ -348,7 +348,7 @@
     },
     "GIG-YYZ|smiles|business": {
       "miles": 247000,
-      "sent_at": "2026-12-19T00:10:29.772222",
+      "sent_at": "2026-12-20T00:14:58.338857",
       "route": "GIG->YYZ",
       "source": "smiles",
       "cabin": "business"
@@ -362,7 +362,7 @@
     },
     "GIG-JFK|smiles|economy": {
       "miles": 79000,
-      "sent_at": "2026-12-19T00:10:29.772222",
+      "sent_at": "2026-12-20T00:14:58.338857",
       "route": "GIG->JFK",
       "source": "smiles",
       "cabin": "economy"
