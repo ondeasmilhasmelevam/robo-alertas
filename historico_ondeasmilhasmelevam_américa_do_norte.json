@@ -329,6 +329,12 @@
       "route": "GIG->JFK",
       "source": "smiles",
       "miles": 79000
+    },
+    "GIG-JFK-smiles-223000-71371ea1": {
+      "sent_at": "2026-12-20T12:06:13.259715",
+      "route": "GIG->JFK",
+      "source": "smiles",
+      "miles": 223000
     }
   },
   "best_prices": {
@@ -341,7 +347,7 @@
     },
     "GIG-JFK|smiles|business": {
       "miles": 223000,
-      "sent_at": "2026-12-19T00:10:29.772222",
+      "sent_at": "2026-12-20T12:06:13.259715",
       "route": "GIG->JFK",
       "source": "smiles",
       "cabin": "business"
