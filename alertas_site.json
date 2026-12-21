@@ -1,5 +1,115 @@
 [
  {
+  "id": "GIG-MAD-iberia-economy",
+  "origem_iata": "GIG",
+  "destino_iata": "MAD",
+  "programa_id": "iberia",
+  "programa": "Avios",
+  "companhia": "Iberia",
+  "cabine": "Econômica",
+  "milhas_ida": 20000,
+  "taxa_ida": 7640.0,
+  "datas_ida": [
+   {
+    "ano": 2027,
+    "mes": 5,
+    "dias": "8 (1), 26 (2)"
+   }
+  ],
+  "milhas_volta": 20000,
+  "taxa_volta": 9240.0,
+  "datas_volta": [
+   {
+    "ano": 2027,
+    "mes": 2,
+    "dias": "10 (1), 17 (3)"
+   },
+   {
+    "ano": 2027,
+    "mes": 3,
+    "dias": "22"
+   },
+   {
+    "ano": 2027,
+    "mes": 4,
+    "dias": "4, 5, 8, 11, 12, 15, 19, 29 (2)"
+   },
+   {
+    "ano": 2027,
+    "mes": 5,
+    "dias": "6, 13, 17, 21, 24"
+   },
+   {
+    "ano": 2027,
+    "mes": 9,
+    "dias": "16 (2), 17, 19, 20, 23, 26, 27"
+   },
+   {
+    "ano": 2027,
+    "mes": 10,
+    "dias": "4, 15 (4), 18, 21, 22, 28"
+   },
+   {
+    "ano": 2027,
+    "mes": 11,
+    "dias": "3, 30"
+   }
+  ],
+  "data": "2026-12-21T03:05:18.060585Z",
+  "total_milhas": 40000,
+  "fonte": "robo-alertas"
+ },
+ {
+  "id": "GRU-MAD-iberia-premium",
+  "origem_iata": "GRU",
+  "destino_iata": "MAD",
+  "programa_id": "iberia",
+  "programa": "Avios",
+  "companhia": "Iberia",
+  "cabine": "Premium Economy",
+  "milhas_ida": 36750,
+  "taxa_ida": 8900.0,
+  "datas_ida": [
+   {
+    "ano": 2027,
+    "mes": 5,
+    "dias": "4 (1)"
+   },
+   {
+    "ano": 2027,
+    "mes": 10,
+    "dias": "17 (2), 24 (2), 25 (2), 27 (2), 28 (2)"
+   }
+  ],
+  "milhas_volta": 36750,
+  "taxa_volta": 9542.0,
+  "datas_volta": [
+   {
+    "ano": 2027,
+    "mes": 1,
+    "dias": "15 (1)"
+   },
+   {
+    "ano": 2027,
+    "mes": 3,
+    "dias": "23 (1)"
+   },
+   {
+    "ano": 2027,
+    "mes": 4,
+    "dias": "4 (1), 24 (2)"
+   },
+   {
+    "ano": 2027,
+    "mes": 5,
+    "dias": "2 (1), 4 (1)"
+   }
+  ],
+  "data": "2026-12-21T03:05:18.060585Z",
+  "total_milhas": 73500,
+  "fonte": "robo-alertas"
+ },
+ {
   "id": "LIM-CDG-smiles-business",
   "origem_iata": "LIM",
   "destino_iata": "CDG",
@@ -3538,7 +3648,7 @@
    {
     "ano": 2027,
     "mes": 10,
-    "dias": "1 (2), 17 (2), 18 (1), 19 (2), 24 (2), 25 (2), 26 (2), 27 (2), 28 (2)"
+    "dias": "1 (2), 17 (2), 18 (1), 19 (2), 24 (2), 25 (2), 26 (2), 27 (2)"
    },
    {
     "ano": 2027,
