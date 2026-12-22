@@ -179,16 +179,21 @@
       "route": "GRU->MVD",
       "source": "smiles_drop",
       "miles": 48000
+    },
+    "GRU-ASU-smiles-46000-b8d9c6b0": {
+      "sent_at": "2026-12-22T00:04:09.467136",
+      "route": "GRU->ASU",
+      "source": "smiles",
+      "miles": 46000
+    },
+    "GRU-ASU-smiles_drop-46000-d41d8cd9": {
+      "sent_at": "2026-12-22T00:04:11.349144",
+      "route": "GRU->ASU",
+      "source": "smiles_drop",
+      "miles": 46000
     }
   },
   "best_prices": {
-    "GRU-AEP|smiles|economy": {
-      "miles": 41000,
-      "sent_at": "2026-12-15T00:02:19.230836",
-      "route": "GRU->AEP",
-      "source": "smiles",
-      "cabin": "economy"
-    },
     "GIG-AEP|smiles|economy": {
       "miles": 39000,
       "sent_at": "2026-12-16T00:06:00.397100",
@@ -235,6 +240,20 @@
       "miles": 48000,
       "sent_at": "2026-12-20T00:07:14.286448",
       "route": "GRU->MVD",
+      "source": "smiles_drop",
+      "cabin": "economy"
+    },
+    "GRU-ASU|smiles|economy": {
+      "miles": 46000,
+      "sent_at": "2026-12-22T00:04:09.467136",
+      "route": "GRU->ASU",
+      "source": "smiles",
+      "cabin": "economy"
+    },
+    "GRU-ASU|smiles_drop|economy": {
+      "miles": 46000,
+      "sent_at": "2026-12-22T00:04:11.349144",
+      "route": "GRU->ASU",
       "source": "smiles_drop",
       "cabin": "economy"
     }
