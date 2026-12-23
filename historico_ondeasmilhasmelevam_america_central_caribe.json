@@ -1,23 +1,5 @@
 {
   "alerts": {
-    "GRU-PUJ-american-99000-bbc316bb": {
-      "sent_at": "2026-12-08T00:16:23.060746",
-      "route": "GRU->PUJ",
-      "source": "american",
-      "miles": 99000
-    },
-    "GRU-AUA-american-99000-16fc5c53": {
-      "sent_at": "2026-12-08T00:16:23.060746",
-      "route": "GRU->AUA",
-      "source": "american",
-      "miles": 99000
-    },
-    "GRU-AUA-american-99000-570630b4": {
-      "sent_at": "2026-12-08T12:07:37.344815",
-      "route": "GRU->AUA",
-      "source": "american",
-      "miles": 99000
-    },
     "GRU-PUJ-american-99000-1694dc70": {
       "sent_at": "2026-12-09T12:06:50.685796",
       "route": "GRU->PUJ",
@@ -131,26 +113,44 @@
       "route": "GRU->PUJ",
       "source": "american",
       "miles": 99000
+    },
+    "GRU-PUJ-american-99000-6611914f": {
+      "sent_at": "2026-12-23T00:13:47.930850",
+      "route": "GRU->PUJ",
+      "source": "american",
+      "miles": 99000
+    },
+    "GRU-AUA-american-99000-045b7e78": {
+      "sent_at": "2026-12-23T00:13:47.930850",
+      "route": "GRU->AUA",
+      "source": "american",
+      "miles": 99000
+    },
+    "GRU-PTY-smiles-67000-b8d9c6b0": {
+      "sent_at": "2026-12-23T00:13:47.930850",
+      "route": "GRU->PTY",
+      "source": "smiles",
+      "miles": 67000
     }
   },
   "best_prices": {
     "GRU-AUA|american|business": {
       "miles": 99000,
-      "sent_at": "2026-12-21T00:14:00.276933",
+      "sent_at": "2026-12-23T00:13:47.930850",
       "route": "GRU->AUA",
       "source": "american",
       "cabin": "business"
     },
     "GRU-PUJ|american|business": {
       "miles": 99000,
-      "sent_at": "2026-12-22T00:12:46.023403",
+      "sent_at": "2026-12-23T00:13:47.930850",
       "route": "GRU->PUJ",
       "source": "american",
       "cabin": "business"
     },
     "GRU-PTY|smiles|economy": {
       "miles": 67000,
-      "sent_at": "2026-12-17T00:12:40.347705",
+      "sent_at": "2026-12-23T00:13:47.930850",
       "route": "GRU->PTY",
       "source": "smiles",
       "cabin": "economy"
