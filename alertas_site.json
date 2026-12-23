@@ -4723,96 +4723,36 @@
   "programa": "Executive Club",
   "companhia": "British Airways",
   "cabine": "Executiva",
-  "milhas_ida": 50500,
-  "taxa_ida": 10900.0,
+  "milhas_ida": 74000,
+  "taxa_ida": 10810.0,
   "datas_ida": [
    {
-    "ano": 2026,
-    "mes": 12,
-    "dias": "25 (2)"
-   },
-   {
     "ano": 2027,
-    "mes": 11,
-    "dias": "25 (1)"
+    "mes": 12,
+    "dias": "3 (1)"
    }
   ],
   "milhas_volta": 50500,
-  "taxa_volta": 12450.0,
+  "taxa_volta": 12320.0,
   "datas_volta": [
-   {
-    "ano": 2027,
-    "mes": 11,
-    "dias": "26 (4)"
-   }
-  ],
-  "data": "2026-12-10T00:14:49.411447Z",
-  "total_milhas": 101000,
-  "fonte": "robo-alertas"
- },
- {
-  "id": "BOG-BCN-smiles-business",
-  "origem_iata": "BOG",
-  "destino_iata": "BCN",
-  "programa_id": "smiles",
-  "programa": "Smiles",
-  "companhia": "GOL",
-  "cabine": "Executiva",
-  "milhas_ida": 366000,
-  "taxa_ida": 0.0,
-  "datas_ida": [
    {
     "ano": 2026,
     "mes": 12,
-    "dias": "13 (1)"
+    "dias": "25, 31"
+   },
+   {
+    "ano": 2027,
+    "mes": 1,
+    "dias": "11 (1)"
+   },
+   {
+    "ano": 2027,
+    "mes": 11,
+    "dias": "26 (2)"
    }
   ],
-  "milhas_volta": 493000,
-  "taxa_volta": 0.0,
-  "datas_volta": [
-   {
-    "ano": 2027,
-    "mes": 3,
-    "dias": "16 (1)"
-   },
-   {
-    "ano": 2027,
-    "mes": 4,
-    "dias": "3 (2), 17 (2)"
-   },
-   {
-    "ano": 2027,
-    "mes": 5,
-    "dias": "4 (2)"
-   },
-   {
-    "ano": 2027,
-    "mes": 6,
-    "dias": "1 (2), 8, 29 (4)"
-   },
-   {
-    "ano": 2027,
-    "mes": 7,
-    "dias": "6 (2), 13 (2)"
-   },
-   {
-    "ano": 2027,
-    "mes": 8,
-    "dias": "3 (2)"
-   },
-   {
-    "ano": 2027,
-    "mes": 9,
-    "dias": "4 (2), 7, 14 (2), 18 (2), 28 (2)"
-   },
-   {
-    "ano": 2027,
-    "mes": 10,
-    "dias": "19 (2), 26 (2)"
-   }
-  ],
-  "data": "2026-12-09T00:16:35.022619Z",
-  "total_milhas": 859000,
+  "data": "2026-12-10T00:14:49.411447Z",
+  "total_milhas": 124500,
   "fonte": "robo-alertas"
  }
 ]

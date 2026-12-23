@@ -1259,6 +1259,12 @@
       "route": "EZE->LHR",
       "source": "british",
       "miles": 60500
+    },
+    "GRU-MAD-british-74000-dd0df54a": {
+      "sent_at": "2026-12-23T03:00:30.937070",
+      "route": "GRU->MAD",
+      "source": "british",
+      "miles": 74000
     }
   },
   "best_prices": {
