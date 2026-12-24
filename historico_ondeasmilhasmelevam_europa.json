@@ -1157,6 +1157,24 @@
       "route": "SCL->LHR",
       "source": "british",
       "miles": 60500
+    },
+    "FOR-MAD-iberia-19500-e032bc78": {
+      "sent_at": "2026-12-24T03:04:35.179033",
+      "route": "FOR->MAD",
+      "source": "iberia",
+      "miles": 19500
+    },
+    "REC-MAD-british-40500-bafde35c": {
+      "sent_at": "2026-12-24T03:04:36.131990",
+      "route": "REC->MAD",
+      "source": "british",
+      "miles": 40500
+    },
+    "GRU-LHR-british-55000-7b40c050": {
+      "sent_at": "2026-12-24T03:04:37.147571",
+      "route": "GRU->LHR",
+      "source": "british",
+      "miles": 55000
     }
   },
   "best_prices": {
@@ -1204,7 +1222,7 @@
     },
     "GRU-LHR|british|premium": {
       "miles": 55000,
-      "sent_at": "2026-12-23T00:12:05.596828",
+      "sent_at": "2026-12-24T03:04:37.147571",
       "route": "GRU->LHR",
       "source": "british",
       "cabin": "premium"
@@ -1246,7 +1264,7 @@
     },
     "REC-MAD|british|business": {
       "miles": 40500,
-      "sent_at": "2026-12-20T00:14:28.553981",
+      "sent_at": "2026-12-24T03:04:36.131990",
       "route": "REC->MAD",
       "source": "british",
       "cabin": "business"
@@ -1402,6 +1420,13 @@
       "miles": 20000,
       "sent_at": "2026-12-22T03:04:45.093056",
       "route": "GRU->MAD",
+      "source": "iberia",
+      "cabin": "economy"
+    },
+    "FOR-MAD|iberia|economy": {
+      "miles": 19500,
+      "sent_at": "2026-12-24T03:04:35.179033",
+      "route": "FOR->MAD",
       "source": "iberia",
       "cabin": "economy"
     }

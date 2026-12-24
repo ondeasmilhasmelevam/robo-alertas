@@ -1,5 +1,60 @@
 [
  {
+  "id": "FOR-MAD-iberia-economy",
+  "origem_iata": "FOR",
+  "destino_iata": "MAD",
+  "programa_id": "iberia",
+  "programa": "Avios",
+  "companhia": "Iberia",
+  "cabine": "Econômica",
+  "milhas_ida": 19500,
+  "taxa_ida": 7370.0,
+  "datas_ida": [
+   {
+    "ano": 2026,
+    "mes": 12,
+    "dias": "24"
+   }
+  ],
+  "milhas_volta": 16000,
+  "taxa_volta": 8160.0,
+  "datas_volta": [
+   {
+    "ano": 2027,
+    "mes": 1,
+    "dias": "21"
+   },
+   {
+    "ano": 2027,
+    "mes": 3,
+    "dias": "10, 23"
+   },
+   {
+    "ano": 2027,
+    "mes": 4,
+    "dias": "13"
+   },
+   {
+    "ano": 2027,
+    "mes": 9,
+    "dias": "16, 19, 21, 23, 26, 28, 30"
+   },
+   {
+    "ano": 2027,
+    "mes": 10,
+    "dias": "18, 21 (1)"
+   },
+   {
+    "ano": 2027,
+    "mes": 11,
+    "dias": "4 (3), 7 (4), 11, 12, 14 (3), 19, 26"
+   }
+  ],
+  "data": "2026-12-24T03:04:37.155875Z",
+  "total_milhas": 35500,
+  "fonte": "robo-alertas"
+ },
+ {
   "id": "CNF-AEP-smiles-economy",
   "origem_iata": "CNF",
   "destino_iata": "AEP",
@@ -1003,50 +1058,25 @@
   "companhia": "British Airways",
   "cabine": "Executiva",
   "milhas_ida": 40500,
-  "taxa_ida": 10410.0,
+  "taxa_ida": 10420.0,
   "datas_ida": [
    {
     "ano": 2027,
     "mes": 11,
     "dias": "23 (1)"
-   },
-   {
-    "ano": 2027,
-    "mes": 12,
-    "dias": "6 (2)"
    }
   ],
-  "milhas_volta": 59000,
-  "taxa_volta": 11300.0,
+  "milhas_volta": 40500,
+  "taxa_volta": 11280.0,
   "datas_volta": [
    {
-    "ano": 2026,
-    "mes": 12,
-    "dias": "30 (1)"
-   },
-   {
     "ano": 2027,
-    "mes": 7,
-    "dias": "7 (1), 10 (1)"
-   },
-   {
-    "ano": 2027,
-    "mes": 8,
-    "dias": "27 (2)"
-   },
-   {
-    "ano": 2027,
-    "mes": 9,
-    "dias": "1 (1), 13 (1)"
-   },
-   {
-    "ano": 2027,
-    "mes": 12,
-    "dias": "4 (2)"
+    "mes": 1,
+    "dias": "13 (1), 29 (1)"
    }
   ],
   "data": "2026-12-20T00:16:30.720438Z",
-  "total_milhas": 99500,
+  "total_milhas": 81000,
   "fonte": "robo-alertas"
  },
  {
@@ -4449,8 +4479,13 @@
    },
    {
     "ano": 2027,
+    "mes": 1,
+    "dias": "21 (1)"
+   },
+   {
+    "ano": 2027,
     "mes": 2,
-    "dias": "8 (1), 9, 15 (1), 17, 23 (4)"
+    "dias": "8 (1), 9, 17 (2), 23 (4)"
    },
    {
     "ano": 2027,
@@ -4480,7 +4515,7 @@
    {
     "ano": 2027,
     "mes": 11,
-    "dias": "1 (1), 2 (2), 3 (2), 4 (2), 7 (1), 9 (1), 10 (2), 13 (2), 15 (2), 17 (2), 18 (2), 19 (2), 21 (2), 22 (2), 23 (2), 24 (2), 26 (2), 27 (2), 30 (2)"
+    "dias": "1 (1), 2 (2), 3 (2), 4 (2), 7 (1), 9 (1), 10 (2), 13 (2), 15, 17 (2), 18 (2), 19 (2), 21 (2), 22 (2), 23 (2), 24 (2), 26 (2), 27 (2), 30 (2)"
    },
    {
     "ano": 2027,
@@ -4499,7 +4534,7 @@
    {
     "ano": 2027,
     "mes": 1,
-    "dias": "6 (4)"
+    "dias": "4 (1)"
    },
    {
     "ano": 2027,
@@ -4957,46 +4992,6 @@
    }
   ],
   "data": "2026-12-11T03:04:05.702286Z",
-  "total_milhas": 124500,
-  "fonte": "robo-alertas"
- },
- {
-  "id": "GRU-MAD-british-business",
-  "origem_iata": "GRU",
-  "destino_iata": "MAD",
-  "programa_id": "british",
-  "programa": "Executive Club",
-  "companhia": "British Airways",
-  "cabine": "Executiva",
-  "milhas_ida": 74000,
-  "taxa_ida": 10810.0,
-  "datas_ida": [
-   {
-    "ano": 2027,
-    "mes": 12,
-    "dias": "3 (1)"
-   }
-  ],
-  "milhas_volta": 50500,
-  "taxa_volta": 12320.0,
-  "datas_volta": [
-   {
-    "ano": 2026,
-    "mes": 12,
-    "dias": "25, 31"
-   },
-   {
-    "ano": 2027,
-    "mes": 1,
-    "dias": "11 (1)"
-   },
-   {
-    "ano": 2027,
-    "mes": 11,
-    "dias": "26 (2)"
-   }
-  ],
-  "data": "2026-12-10T00:14:49.411447Z",
   "total_milhas": 124500,
   "fonte": "robo-alertas"
  }
