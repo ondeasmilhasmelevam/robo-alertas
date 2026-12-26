@@ -1,89 +1,5 @@
 {
   "alerts": {
-    "GIG-MCO-smiles-207000-d0c8caf2": {
-      "sent_at": "2026-12-10T00:12:54.433647",
-      "route": "GIG->MCO",
-      "source": "smiles",
-      "miles": 207000
-    },
-    "GIG-DFW-smiles-254000-36124cd1": {
-      "sent_at": "2026-12-10T00:12:54.433647",
-      "route": "GIG->DFW",
-      "source": "smiles",
-      "miles": 254000
-    },
-    "GIG-JFK-smiles-79000-d0c8caf2": {
-      "sent_at": "2026-12-10T00:12:54.433647",
-      "route": "GIG->JFK",
-      "source": "smiles",
-      "miles": 79000
-    },
-    "GIG-MCO-smiles-207000-36124cd1": {
-      "sent_at": "2026-12-10T12:04:36.503714",
-      "route": "GIG->MCO",
-      "source": "smiles",
-      "miles": 207000
-    },
-    "GIG-DFW-smiles-254000-565b9c3c": {
-      "sent_at": "2026-12-10T12:04:36.503714",
-      "route": "GIG->DFW",
-      "source": "smiles",
-      "miles": 254000
-    },
-    "GIG-JFK-smiles-79000-574634c0": {
-      "sent_at": "2026-12-10T12:04:36.503714",
-      "route": "GIG->JFK",
-      "source": "smiles",
-      "miles": 79000
-    },
-    "GIG-MCO-smiles-207000-6311f595": {
-      "sent_at": "2026-12-11T00:11:35.098958",
-      "route": "GIG->MCO",
-      "source": "smiles",
-      "miles": 207000
-    },
-    "GIG-JFK-smiles-223000-574634c0": {
-      "sent_at": "2026-12-11T00:11:35.098958",
-      "route": "GIG->JFK",
-      "source": "smiles",
-      "miles": 223000
-    },
-    "GIG-DFW-smiles-254000-a738283d": {
-      "sent_at": "2026-12-11T00:11:35.098958",
-      "route": "GIG->DFW",
-      "source": "smiles",
-      "miles": 254000
-    },
-    "GIG-MCO-smiles-207000-d0ad7cba": {
-      "sent_at": "2026-12-11T12:07:54.206010",
-      "route": "GIG->MCO",
-      "source": "smiles",
-      "miles": 207000
-    },
-    "GIG-YYZ-smiles-247000-2ccb321d": {
-      "sent_at": "2026-12-11T12:07:54.206010",
-      "route": "GIG->YYZ",
-      "source": "smiles",
-      "miles": 247000
-    },
-    "GIG-DFW-smiles-254000-5eb913f8": {
-      "sent_at": "2026-12-11T12:07:54.206010",
-      "route": "GIG->DFW",
-      "source": "smiles",
-      "miles": 254000
-    },
-    "GIG-MCO-smiles-207000-c386f036": {
-      "sent_at": "2026-12-12T00:14:16.183544",
-      "route": "GIG->MCO",
-      "source": "smiles",
-      "miles": 207000
-    },
-    "GIG-JFK-smiles-223000-1cff0a06": {
-      "sent_at": "2026-12-12T00:14:16.183544",
-      "route": "GIG->JFK",
-      "source": "smiles",
-      "miles": 223000
-    },
     "GIG-DFW-smiles-254000-c386f036": {
       "sent_at": "2026-12-12T12:04:51.670245",
       "route": "GIG->DFW",
@@ -371,12 +287,30 @@
       "route": "GIG->JFK",
       "source": "smiles",
       "miles": 79000
+    },
+    "GIG-MIA-smiles-194000-84c90efa": {
+      "sent_at": "2026-12-26T00:14:17.799456",
+      "route": "GIG->MIA",
+      "source": "smiles",
+      "miles": 194000
+    },
+    "GIG-MCO-smiles-207000-073676f3": {
+      "sent_at": "2026-12-26T00:14:17.799456",
+      "route": "GIG->MCO",
+      "source": "smiles",
+      "miles": 207000
+    },
+    "GIG-MIA-smiles_drop-194000-d41d8cd9": {
+      "sent_at": "2026-12-26T00:14:18.929689",
+      "route": "GIG->MIA",
+      "source": "smiles_drop",
+      "miles": 194000
     }
   },
   "best_prices": {
     "GIG-MCO|smiles|business": {
       "miles": 207000,
-      "sent_at": "2026-12-22T00:11:48.535504",
+      "sent_at": "2026-12-26T00:14:17.799456",
       "route": "GIG->MCO",
       "source": "smiles",
       "cabin": "business"
@@ -413,6 +347,20 @@
       "miles": 247000,
       "sent_at": "2026-12-23T00:12:33.477548",
       "route": "GIG->YYZ",
+      "source": "smiles_drop",
+      "cabin": "business"
+    },
+    "GIG-MIA|smiles|business": {
+      "miles": 194000,
+      "sent_at": "2026-12-26T00:14:17.799456",
+      "route": "GIG->MIA",
+      "source": "smiles",
+      "cabin": "business"
+    },
+    "GIG-MIA|smiles_drop|business": {
+      "miles": 194000,
+      "sent_at": "2026-12-26T00:14:18.929689",
+      "route": "GIG->MIA",
       "source": "smiles_drop",
       "cabin": "business"
     }
