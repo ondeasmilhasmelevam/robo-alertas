@@ -1,11 +1,5 @@
 {
   "alerts": {
-    "GIG-DFW-smiles-254000-c386f036": {
-      "sent_at": "2026-12-12T12:04:51.670245",
-      "route": "GIG->DFW",
-      "source": "smiles",
-      "miles": 254000
-    },
     "GIG-DFW-smiles-254000-6793455a": {
       "sent_at": "2026-12-13T00:11:51.982663",
       "route": "GIG->DFW",
@@ -305,12 +299,24 @@
       "route": "GIG->MIA",
       "source": "smiles_drop",
       "miles": 194000
+    },
+    "GIG-MIA-smiles-194000-b2e7c780": {
+      "sent_at": "2026-12-26T12:05:19.294532",
+      "route": "GIG->MIA",
+      "source": "smiles",
+      "miles": 194000
+    },
+    "GIG-MCO-smiles-207000-aa6e60ec": {
+      "sent_at": "2026-12-26T12:05:19.294532",
+      "route": "GIG->MCO",
+      "source": "smiles",
+      "miles": 207000
     }
   },
   "best_prices": {
     "GIG-MCO|smiles|business": {
       "miles": 207000,
-      "sent_at": "2026-12-26T00:14:17.799456",
+      "sent_at": "2026-12-26T12:05:19.294532",
       "route": "GIG->MCO",
       "source": "smiles",
       "cabin": "business"
@@ -352,7 +358,7 @@
     },
     "GIG-MIA|smiles|business": {
       "miles": 194000,
-      "sent_at": "2026-12-26T00:14:17.799456",
+      "sent_at": "2026-12-26T12:05:19.294532",
       "route": "GIG->MIA",
       "source": "smiles",
       "cabin": "business"
