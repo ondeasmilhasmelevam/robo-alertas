@@ -323,6 +323,12 @@
       "route": "GIG->JFK",
       "source": "smiles",
       "miles": 79000
+    },
+    "GIG-MIA-smiles-194000-aa6e60ec": {
+      "sent_at": "2026-12-27T12:03:14.877852",
+      "route": "GIG->MIA",
+      "source": "smiles",
+      "miles": 194000
     }
   },
   "best_prices": {
@@ -370,7 +376,7 @@
     },
     "GIG-MIA|smiles|business": {
       "miles": 194000,
-      "sent_at": "2026-12-26T12:05:19.294532",
+      "sent_at": "2026-12-27T12:03:14.877852",
       "route": "GIG->MIA",
       "source": "smiles",
       "cabin": "business"
