@@ -1,23 +1,5 @@
 {
   "alerts": {
-    "GIG-AEP-smiles-39000-2a7f2b64": {
-      "sent_at": "2026-12-12T00:07:30.787769",
-      "route": "GIG->AEP",
-      "source": "smiles",
-      "miles": 39000
-    },
-    "GRU-AEP-smiles-41000-3aba6344": {
-      "sent_at": "2026-12-12T00:07:30.787769",
-      "route": "GRU->AEP",
-      "source": "smiles",
-      "miles": 41000
-    },
-    "GRU-AEP-smiles-41000-9eaae616": {
-      "sent_at": "2026-12-13T00:04:15.104400",
-      "route": "GRU->AEP",
-      "source": "smiles",
-      "miles": 41000
-    },
     "GRU-AEP-smiles-41000-c386f036": {
       "sent_at": "2026-12-14T00:03:29.493105",
       "route": "GRU->AEP",
@@ -215,6 +197,12 @@
       "route": "GRU->ASU",
       "source": "smiles_drop",
       "miles": 40000
+    },
+    "GIG-EZE-smiles-47000-14f1054d": {
+      "sent_at": "2026-12-27T00:05:21.272610",
+      "route": "GIG->EZE",
+      "source": "smiles",
+      "miles": 47000
     }
   },
   "best_prices": {
@@ -283,7 +271,7 @@
     },
     "GIG-EZE|smiles|economy": {
       "miles": 47000,
-      "sent_at": "2026-12-26T00:05:50.005468",
+      "sent_at": "2026-12-27T00:05:21.272610",
       "route": "GIG->EZE",
       "source": "smiles",
       "cabin": "economy"
