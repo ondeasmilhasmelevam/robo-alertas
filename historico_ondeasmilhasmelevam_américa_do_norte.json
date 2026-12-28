@@ -1,11 +1,5 @@
 {
   "alerts": {
-    "GIG-DFW-smiles-254000-d93bb8ea": {
-      "sent_at": "2026-12-14T00:10:58.717123",
-      "route": "GIG->DFW",
-      "source": "smiles",
-      "miles": 254000
-    },
     "GIG-MCO-smiles-207000-1cff0a06": {
       "sent_at": "2026-12-14T12:07:33.718598",
       "route": "GIG->MCO",
@@ -329,6 +323,12 @@
       "route": "GIG->MIA",
       "source": "smiles",
       "miles": 194000
+    },
+    "GIG-YYZ-smiles-247000-c76d9402": {
+      "sent_at": "2026-12-28T00:11:18.033632",
+      "route": "GIG->YYZ",
+      "source": "smiles",
+      "miles": 247000
     }
   },
   "best_prices": {
@@ -348,7 +348,7 @@
     },
     "GIG-YYZ|smiles|business": {
       "miles": 247000,
-      "sent_at": "2026-12-27T00:13:03.775495",
+      "sent_at": "2026-12-28T00:11:18.033632",
       "route": "GIG->YYZ",
       "source": "smiles",
       "cabin": "business"

@@ -1,17 +1,5 @@
 {
   "alerts": {
-    "GRU-AEP-smiles-41000-c386f036": {
-      "sent_at": "2026-12-14T00:03:29.493105",
-      "route": "GRU->AEP",
-      "source": "smiles",
-      "miles": 41000
-    },
-    "GIG-AEP-smiles-41000-7f8122dc": {
-      "sent_at": "2026-12-14T00:03:29.493105",
-      "route": "GIG->AEP",
-      "source": "smiles",
-      "miles": 41000
-    },
     "GRU-AEP-smiles-41000-7f8122dc": {
       "sent_at": "2026-12-15T00:02:19.230836",
       "route": "GRU->AEP",
@@ -203,6 +191,36 @@
       "route": "GIG->EZE",
       "source": "smiles",
       "miles": 47000
+    },
+    "GIG-ROS-smiles-28000-c3d8fd2a": {
+      "sent_at": "2026-12-28T00:03:45.725650",
+      "route": "GIG->ROS",
+      "source": "smiles",
+      "miles": 28000
+    },
+    "GRU-ASU-smiles-40000-5e723c09": {
+      "sent_at": "2026-12-28T00:03:45.725650",
+      "route": "GRU->ASU",
+      "source": "smiles",
+      "miles": 40000
+    },
+    "GIG-EZE-smiles-47000-5e723c09": {
+      "sent_at": "2026-12-28T00:03:45.725650",
+      "route": "GIG->EZE",
+      "source": "smiles",
+      "miles": 47000
+    },
+    "GRU-EZE-smiles-47000-32591152": {
+      "sent_at": "2026-12-28T00:03:45.725650",
+      "route": "GRU->EZE",
+      "source": "smiles",
+      "miles": 47000
+    },
+    "GRU-EZE-smiles_drop-47000-d41d8cd9": {
+      "sent_at": "2026-12-28T00:03:47.295697",
+      "route": "GRU->EZE",
+      "source": "smiles_drop",
+      "miles": 47000
     }
   },
   "best_prices": {
@@ -213,23 +231,9 @@
       "source": "smiles",
       "cabin": "economy"
     },
-    "GIG-MVD|smiles|economy": {
-      "miles": 41000,
-      "sent_at": "2026-12-20T00:07:12.886076",
-      "route": "GIG->MVD",
-      "source": "smiles",
-      "cabin": "economy"
-    },
-    "GRU-MVD|smiles_drop|economy": {
-      "miles": 48000,
-      "sent_at": "2026-12-20T00:07:14.286448",
-      "route": "GRU->MVD",
-      "source": "smiles_drop",
-      "cabin": "economy"
-    },
     "GRU-ASU|smiles|economy": {
       "miles": 40000,
-      "sent_at": "2026-12-26T00:05:50.005468",
+      "sent_at": "2026-12-28T00:03:45.725650",
       "route": "GRU->ASU",
       "source": "smiles",
       "cabin": "economy"
@@ -250,7 +254,7 @@
     },
     "GRU-EZE|smiles|economy": {
       "miles": 47000,
-      "sent_at": "2026-12-23T00:04:15.388328",
+      "sent_at": "2026-12-28T00:03:45.725650",
       "route": "GRU->EZE",
       "source": "smiles",
       "cabin": "economy"
@@ -271,7 +275,7 @@
     },
     "GIG-EZE|smiles|economy": {
       "miles": 47000,
-      "sent_at": "2026-12-27T00:05:21.272610",
+      "sent_at": "2026-12-28T00:03:45.725650",
       "route": "GIG->EZE",
       "source": "smiles",
       "cabin": "economy"
@@ -299,9 +303,16 @@
     },
     "GIG-ROS|smiles|economy": {
       "miles": 28000,
-      "sent_at": "2026-12-25T00:03:58.281444",
+      "sent_at": "2026-12-28T00:03:45.725650",
       "route": "GIG->ROS",
       "source": "smiles",
+      "cabin": "economy"
+    },
+    "GRU-EZE|smiles_drop|economy": {
+      "miles": 47000,
+      "sent_at": "2026-12-28T00:03:47.295697",
+      "route": "GRU->EZE",
+      "source": "smiles_drop",
       "cabin": "economy"
     }
   }

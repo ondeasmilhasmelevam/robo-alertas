@@ -1025,12 +1025,36 @@
       "route": "SDU->BSB",
       "source": "american",
       "miles": 7500
+    },
+    "SDU-CGH-american-7500-a36a8571": {
+      "sent_at": "2026-12-28T00:12:32.731326",
+      "route": "SDU->CGH",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-VCP-american-7500-aa6e60ec": {
+      "sent_at": "2026-12-28T00:12:32.731326",
+      "route": "GIG->VCP",
+      "source": "american",
+      "miles": 7500
+    },
+    "SDU-CNF-american-7500-aa6e60ec": {
+      "sent_at": "2026-12-28T00:12:32.731326",
+      "route": "SDU->CNF",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-CGH-american-7500-aa6e60ec": {
+      "sent_at": "2026-12-28T00:12:32.731326",
+      "route": "GIG->CGH",
+      "source": "american",
+      "miles": 7500
     }
   },
   "best_prices": {
     "SDU-CGH|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-26T00:15:54.442596",
+      "sent_at": "2026-12-28T00:12:32.731326",
       "route": "SDU->CGH",
       "source": "american",
       "cabin": "economy"
@@ -1072,7 +1096,7 @@
     },
     "GIG-CGH|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-26T00:15:54.442596",
+      "sent_at": "2026-12-28T00:12:32.731326",
       "route": "GIG->CGH",
       "source": "american",
       "cabin": "economy"
@@ -1107,7 +1131,7 @@
     },
     "GIG-VCP|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-25T00:15:45.193133",
+      "sent_at": "2026-12-28T00:12:32.731326",
       "route": "GIG->VCP",
       "source": "american",
       "cabin": "economy"
@@ -1124,13 +1148,6 @@
       "sent_at": "2026-12-25T00:15:45.193133",
       "route": "GIG->CNF",
       "source": "smiles",
-      "cabin": "economy"
-    },
-    "GIG-BSB|american_drop|economy": {
-      "miles": 7500,
-      "sent_at": "2026-12-20T00:16:28.714190",
-      "route": "GIG->BSB",
-      "source": "american_drop",
       "cabin": "economy"
     },
     "GIG-VCP|american_drop|economy": {
@@ -1156,7 +1173,7 @@
     },
     "SDU-CNF|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-26T00:15:54.442596",
+      "sent_at": "2026-12-28T00:12:32.731326",
       "route": "SDU->CNF",
       "source": "american",
       "cabin": "economy"

@@ -1,65 +1,5 @@
 {
   "alerts": {
-    "LIM-MAD-iberia-20000-8020c2b1": {
-      "sent_at": "2026-12-13T03:04:40.141561",
-      "route": "LIM->MAD",
-      "source": "iberia",
-      "miles": 20000
-    },
-    "GRU-CDG-flyingblue-63750-06267685": {
-      "sent_at": "2026-12-14T00:10:36.388072",
-      "route": "GRU->CDG",
-      "source": "flyingblue",
-      "miles": 63750
-    },
-    "SCL-LHR-british-77000-0050b95b": {
-      "sent_at": "2026-12-14T00:10:36.388072",
-      "route": "SCL->LHR",
-      "source": "british",
-      "miles": 77000
-    },
-    "GRU-MAD-british-20000-ed0922de": {
-      "sent_at": "2026-12-14T00:10:36.388072",
-      "route": "GRU->MAD",
-      "source": "british",
-      "miles": 20000
-    },
-    "SCL-LHR-british-30500-727a6f51": {
-      "sent_at": "2026-12-14T00:10:36.388072",
-      "route": "SCL->LHR",
-      "source": "british",
-      "miles": 30500
-    },
-    "FOR-CDG-smiles-105000-c386f036": {
-      "sent_at": "2026-12-14T00:10:36.388072",
-      "route": "FOR->CDG",
-      "source": "smiles",
-      "miles": 105000
-    },
-    "GRU-MAD-british-36750-b68650a0": {
-      "sent_at": "2026-12-14T00:10:36.388072",
-      "route": "GRU->MAD",
-      "source": "british",
-      "miles": 36750
-    },
-    "GRU-LHR-british-55000-b7aadf58": {
-      "sent_at": "2026-12-14T00:10:36.388072",
-      "route": "GRU->LHR",
-      "source": "british",
-      "miles": 55000
-    },
-    "SCL-LHR-british-60500-36e243c5": {
-      "sent_at": "2026-12-14T00:10:36.388072",
-      "route": "SCL->LHR",
-      "source": "british",
-      "miles": 60500
-    },
-    "BOG-MAD-smiles_drop-363000-d41d8cd9": {
-      "sent_at": "2026-12-14T00:10:37.733569",
-      "route": "BOG->MAD",
-      "source": "smiles_drop",
-      "miles": 363000
-    },
     "FOR-MAD-iberia-59000-e565e15f": {
       "sent_at": "2026-12-14T03:03:19.633577",
       "route": "FOR->MAD",
@@ -1109,40 +1049,106 @@
       "route": "LIM->CDG",
       "source": "smiles_drop",
       "miles": 375000
+    },
+    "BOG-FRA-lufthansa-43962-151421cb": {
+      "sent_at": "2026-12-28T00:10:59.361105",
+      "route": "BOG->FRA",
+      "source": "lufthansa",
+      "miles": 43962
+    },
+    "SCL-LHR-british-77000-cb0a3b5b": {
+      "sent_at": "2026-12-28T00:10:59.361105",
+      "route": "SCL->LHR",
+      "source": "british",
+      "miles": 77000
+    },
+    "EZE-LHR-british-77000-717c2538": {
+      "sent_at": "2026-12-28T00:10:59.361105",
+      "route": "EZE->LHR",
+      "source": "british",
+      "miles": 77000
+    },
+    "BOG-ZRH-aeroplan-80000-c76d9402": {
+      "sent_at": "2026-12-28T00:10:59.361105",
+      "route": "BOG->ZRH",
+      "source": "aeroplan",
+      "miles": 80000
+    },
+    "BOG-LHR-aeroplan-80000-b2e7c780": {
+      "sent_at": "2026-12-28T00:10:59.361105",
+      "route": "BOG->LHR",
+      "source": "aeroplan",
+      "miles": 80000
+    },
+    "EZE-LHR-british-30500-43ab3625": {
+      "sent_at": "2026-12-28T00:10:59.361105",
+      "route": "EZE->LHR",
+      "source": "british",
+      "miles": 30500
+    },
+    "SCL-LHR-british-30500-d7f497eb": {
+      "sent_at": "2026-12-28T00:10:59.361105",
+      "route": "SCL->LHR",
+      "source": "british",
+      "miles": 30500
+    },
+    "FOR-CDG-smiles-105000-c3d8fd2a": {
+      "sent_at": "2026-12-28T00:10:59.361105",
+      "route": "FOR->CDG",
+      "source": "smiles",
+      "miles": 105000
+    },
+    "GRU-LHR-british-55000-1a5459f3": {
+      "sent_at": "2026-12-28T00:10:59.361105",
+      "route": "GRU->LHR",
+      "source": "british",
+      "miles": 55000
+    },
+    "SCL-LHR-british-60500-1caf58a5": {
+      "sent_at": "2026-12-28T00:10:59.361105",
+      "route": "SCL->LHR",
+      "source": "british",
+      "miles": 60500
+    },
+    "EZE-LHR-british-60500-ed2c722f": {
+      "sent_at": "2026-12-28T00:10:59.361105",
+      "route": "EZE->LHR",
+      "source": "british",
+      "miles": 60500
     }
   },
   "best_prices": {
     "SCL-LHR|british|business": {
       "miles": 77000,
-      "sent_at": "2026-12-22T00:11:22.145695",
+      "sent_at": "2026-12-28T00:10:59.361105",
       "route": "SCL->LHR",
       "source": "british",
       "cabin": "business"
     },
     "EZE-LHR|british|business": {
       "miles": 77000,
-      "sent_at": "2026-12-26T00:13:52.227736",
+      "sent_at": "2026-12-28T00:10:59.361105",
       "route": "EZE->LHR",
       "source": "british",
       "cabin": "business"
     },
     "FOR-CDG|smiles|economy": {
       "miles": 105000,
-      "sent_at": "2026-12-27T00:12:27.099987",
+      "sent_at": "2026-12-28T00:10:59.361105",
       "route": "FOR->CDG",
       "source": "smiles",
       "cabin": "economy"
     },
     "SCL-LHR|british|economy": {
       "miles": 30500,
-      "sent_at": "2026-12-26T03:01:24.571793",
+      "sent_at": "2026-12-28T00:10:59.361105",
       "route": "SCL->LHR",
       "source": "british",
       "cabin": "economy"
     },
     "BOG-LHR|aeroplan|business": {
       "miles": 80000,
-      "sent_at": "2026-12-26T00:13:52.227736",
+      "sent_at": "2026-12-28T00:10:59.361105",
       "route": "BOG->LHR",
       "source": "aeroplan",
       "cabin": "business"
@@ -1156,7 +1162,7 @@
     },
     "GRU-LHR|british|premium": {
       "miles": 55000,
-      "sent_at": "2026-12-27T00:12:27.099987",
+      "sent_at": "2026-12-28T00:10:59.361105",
       "route": "GRU->LHR",
       "source": "british",
       "cabin": "premium"
@@ -1170,14 +1176,14 @@
     },
     "EZE-LHR|british|premium": {
       "miles": 60500,
-      "sent_at": "2026-12-26T00:13:52.227736",
+      "sent_at": "2026-12-28T00:10:59.361105",
       "route": "EZE->LHR",
       "source": "british",
       "cabin": "premium"
     },
     "SCL-LHR|british|premium": {
       "miles": 60500,
-      "sent_at": "2026-12-26T03:01:25.613799",
+      "sent_at": "2026-12-28T00:10:59.361105",
       "route": "SCL->LHR",
       "source": "british",
       "cabin": "premium"
@@ -1212,7 +1218,7 @@
     },
     "BOG-ZRH|aeroplan|business": {
       "miles": 80000,
-      "sent_at": "2026-12-26T00:13:52.227736",
+      "sent_at": "2026-12-28T00:10:59.361105",
       "route": "BOG->ZRH",
       "source": "aeroplan",
       "cabin": "business"
@@ -1247,28 +1253,14 @@
     },
     "EZE-LHR|british|economy": {
       "miles": 30500,
-      "sent_at": "2026-12-27T00:12:27.099987",
+      "sent_at": "2026-12-28T00:10:59.361105",
       "route": "EZE->LHR",
       "source": "british",
       "cabin": "economy"
     },
-    "BOG-CDG|aeroplan_drop|business": {
-      "miles": 80000,
-      "sent_at": "2026-12-20T00:14:30.018623",
-      "route": "BOG->CDG",
-      "source": "aeroplan_drop",
-      "cabin": "business"
-    },
-    "EZE-MAD|iberia|economy": {
-      "miles": 24000,
-      "sent_at": "2026-12-20T03:02:16.777528",
-      "route": "EZE->MAD",
-      "source": "iberia",
-      "cabin": "economy"
-    },
     "BOG-FRA|lufthansa|business": {
       "miles": 43962,
-      "sent_at": "2026-12-27T00:12:27.099987",
+      "sent_at": "2026-12-28T00:10:59.361105",
       "route": "BOG->FRA",
       "source": "lufthansa",
       "cabin": "business"
