@@ -977,12 +977,18 @@
       "route": "GIG->CWB",
       "source": "latam",
       "miles": 7670
+    },
+    "SDU-CGH-american-7500-aa6e60ec": {
+      "sent_at": "2026-12-29T00:11:09.233878",
+      "route": "SDU->CGH",
+      "source": "american",
+      "miles": 7500
     }
   },
   "best_prices": {
     "SDU-CGH|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-28T00:12:32.731326",
+      "sent_at": "2026-12-29T00:11:09.233878",
       "route": "SDU->CGH",
       "source": "american",
       "cabin": "economy"
