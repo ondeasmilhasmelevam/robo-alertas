@@ -1109,6 +1109,18 @@
       "route": "GIG->LHR",
       "source": "british",
       "miles": 55000
+    },
+    "GRU-MAD-british-36750-bce37556": {
+      "sent_at": "2026-12-29T03:01:38.208803",
+      "route": "GRU->MAD",
+      "source": "british",
+      "miles": 36750
+    },
+    "EZE-MAD-iberia-60500-8aff1df0": {
+      "sent_at": "2026-12-29T03:01:39.161375",
+      "route": "EZE->MAD",
+      "source": "iberia",
+      "miles": 60500
     }
   },
   "best_prices": {
@@ -1149,7 +1161,7 @@
     },
     "GRU-MAD|british|premium": {
       "miles": 36750,
-      "sent_at": "2026-12-29T00:09:47.487804",
+      "sent_at": "2026-12-29T03:01:38.208803",
       "route": "GRU->MAD",
       "source": "british",
       "cabin": "premium"
@@ -1419,6 +1431,13 @@
       "route": "LIM->MAD",
       "source": "iberia",
       "cabin": "economy"
+    },
+    "EZE-MAD|iberia|business": {
+      "miles": 60500,
+      "sent_at": "2026-12-29T03:01:39.161375",
+      "route": "EZE->MAD",
+      "source": "iberia",
+      "cabin": "business"
     }
   }
 }
