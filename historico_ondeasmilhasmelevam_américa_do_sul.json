@@ -1,11 +1,5 @@
 {
   "alerts": {
-    "GIG-AEP-smiles-39000-a401d2d9": {
-      "sent_at": "2026-12-16T00:06:00.397100",
-      "route": "GIG->AEP",
-      "source": "smiles",
-      "miles": 39000
-    },
     "GIG-ROS-smiles-28000-51d37fec": {
       "sent_at": "2026-12-17T00:04:50.658337",
       "route": "GIG->ROS",
@@ -233,19 +227,43 @@
       "route": "GIG->EZE",
       "source": "smiles",
       "miles": 47000
+    },
+    "GRU-AEP-smiles-33000-b2e7c780": {
+      "sent_at": "2026-12-30T00:06:10.238915",
+      "route": "GRU->AEP",
+      "source": "smiles",
+      "miles": 33000
+    },
+    "GIG-EZE-smiles-34000-b2e7c780": {
+      "sent_at": "2026-12-30T00:06:10.238915",
+      "route": "GIG->EZE",
+      "source": "smiles",
+      "miles": 34000
+    },
+    "GIG-AEP-smiles-39000-b2e7c780": {
+      "sent_at": "2026-12-30T00:06:10.238915",
+      "route": "GIG->AEP",
+      "source": "smiles",
+      "miles": 39000
+    },
+    "GRU-ASU-smiles-40000-aa6e60ec": {
+      "sent_at": "2026-12-30T00:06:10.238915",
+      "route": "GRU->ASU",
+      "source": "smiles",
+      "miles": 40000
     }
   },
   "best_prices": {
     "GIG-AEP|smiles|economy": {
       "miles": 39000,
-      "sent_at": "2026-12-26T00:05:50.005468",
+      "sent_at": "2026-12-30T00:06:10.238915",
       "route": "GIG->AEP",
       "source": "smiles",
       "cabin": "economy"
     },
     "GRU-ASU|smiles|economy": {
       "miles": 40000,
-      "sent_at": "2026-12-29T00:02:47.231703",
+      "sent_at": "2026-12-30T00:06:10.238915",
       "route": "GRU->ASU",
       "source": "smiles",
       "cabin": "economy"
@@ -258,8 +276,8 @@
       "cabin": "economy"
     },
     "GRU-AEP|smiles|economy": {
-      "miles": 41000,
-      "sent_at": "2026-12-26T00:05:50.005468",
+      "miles": 33000,
+      "sent_at": "2026-12-30T00:06:10.238915",
       "route": "GRU->AEP",
       "source": "smiles",
       "cabin": "economy"
@@ -286,8 +304,8 @@
       "cabin": "economy"
     },
     "GIG-EZE|smiles|economy": {
-      "miles": 47000,
-      "sent_at": "2026-12-29T00:02:47.231703",
+      "miles": 34000,
+      "sent_at": "2026-12-30T00:06:10.238915",
       "route": "GIG->EZE",
       "source": "smiles",
       "cabin": "economy"

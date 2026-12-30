@@ -1,95 +1,5 @@
 {
   "alerts": {
-    "GIG-FLN-american-7500-7bf3ebc6": {
-      "sent_at": "2026-12-15T00:11:50.408946",
-      "route": "GIG->FLN",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-CWB-american-7500-7bf3ebc6": {
-      "sent_at": "2026-12-15T00:11:50.408946",
-      "route": "GIG->CWB",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-CNF-american-7500-7bf3ebc6": {
-      "sent_at": "2026-12-15T00:11:50.408946",
-      "route": "GIG->CNF",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-MAO-american-7500-7bf3ebc6": {
-      "sent_at": "2026-12-15T00:11:50.408946",
-      "route": "GIG->MAO",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-CGB-american-7500-7bf3ebc6": {
-      "sent_at": "2026-12-15T00:11:50.408946",
-      "route": "GIG->CGB",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-IGU-american-7500-55101e4b": {
-      "sent_at": "2026-12-15T00:11:50.408946",
-      "route": "GIG->IGU",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-NVT-american-7500-55101e4b": {
-      "sent_at": "2026-12-15T00:11:50.408946",
-      "route": "GIG->NVT",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-GRU-american-7500-55101e4b": {
-      "sent_at": "2026-12-15T00:11:50.408946",
-      "route": "GIG->GRU",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-BSB-american-7500-55101e4b": {
-      "sent_at": "2026-12-15T00:11:50.408946",
-      "route": "GIG->BSB",
-      "source": "american",
-      "miles": 7500
-    },
-    "SDU-CGH-american-7500-55101e4b": {
-      "sent_at": "2026-12-15T00:11:50.408946",
-      "route": "SDU->CGH",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-CGH-american-7500-7bf3ebc6": {
-      "sent_at": "2026-12-15T00:11:50.408946",
-      "route": "GIG->CGH",
-      "source": "american",
-      "miles": 7500
-    },
-    "SDU-BSB-american-7500-7bf3ebc6": {
-      "sent_at": "2026-12-15T00:11:50.408946",
-      "route": "SDU->BSB",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-POA-american-7500-7f8122dc": {
-      "sent_at": "2026-12-15T00:11:50.408946",
-      "route": "GIG->POA",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-VCP-american-7500-7bf3ebc6": {
-      "sent_at": "2026-12-15T00:11:50.408946",
-      "route": "GIG->VCP",
-      "source": "american",
-      "miles": 7500
-    },
-    "GIG-GYN-american_drop-7500-d41d8cd9": {
-      "sent_at": "2026-12-15T00:11:52.843147",
-      "route": "GIG->GYN",
-      "source": "american_drop",
-      "miles": 7500
-    },
     "GIG-CNF-american-7500-ca51f1ea": {
       "sent_at": "2026-12-16T00:15:48.113201",
       "route": "GIG->CNF",
@@ -983,12 +893,120 @@
       "route": "SDU->CGH",
       "source": "american",
       "miles": 7500
+    },
+    "GIG-VCP-american-7500-54221178": {
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "GIG->VCP",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-CGH-american-7500-3ee09eed": {
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "GIG->CGH",
+      "source": "american",
+      "miles": 7500
+    },
+    "SDU-CGH-american-7500-b7c23fc5": {
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "SDU->CGH",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-VIX-american-7500-988a22c8": {
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "GIG->VIX",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-MCZ-american-7500-988a22c8": {
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "GIG->MCZ",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-GRU-american-7500-988a22c8": {
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "GIG->GRU",
+      "source": "american",
+      "miles": 7500
+    },
+    "SDU-CNF-american-7500-988a22c8": {
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "SDU->CNF",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-SSA-american-7500-988a22c8": {
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "GIG->SSA",
+      "source": "american",
+      "miles": 7500
+    },
+    "SDU-BSB-american-7500-988a22c8": {
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "SDU->BSB",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-POA-american-7500-988a22c8": {
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "GIG->POA",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-AJU-american-7500-988a22c8": {
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "GIG->AJU",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-FLN-american-7500-988a22c8": {
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "GIG->FLN",
+      "source": "american",
+      "miles": 7500
+    },
+    "SDU-GRU-american-7500-988a22c8": {
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "SDU->GRU",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-CNF-american-7500-988a22c8": {
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "GIG->CNF",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-MCZ-american_drop-7500-d41d8cd9": {
+      "sent_at": "2026-12-30T00:15:17.023806",
+      "route": "GIG->MCZ",
+      "source": "american_drop",
+      "miles": 7500
+    },
+    "GIG-FLN-american_drop-7500-d41d8cd9": {
+      "sent_at": "2026-12-30T00:15:20.760808",
+      "route": "GIG->FLN",
+      "source": "american_drop",
+      "miles": 7500
+    },
+    "GIG-SSA-american_drop-7500-d41d8cd9": {
+      "sent_at": "2026-12-30T00:15:24.470179",
+      "route": "GIG->SSA",
+      "source": "american_drop",
+      "miles": 7500
+    },
+    "GIG-AJU-american_drop-7500-d41d8cd9": {
+      "sent_at": "2026-12-30T00:15:27.630681",
+      "route": "GIG->AJU",
+      "source": "american_drop",
+      "miles": 7500
     }
   },
   "best_prices": {
     "SDU-CGH|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-29T00:11:09.233878",
+      "sent_at": "2026-12-30T00:15:15.897318",
       "route": "SDU->CGH",
       "source": "american",
       "cabin": "economy"
@@ -1002,21 +1020,21 @@
     },
     "GIG-CNF|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-26T00:15:54.442596",
+      "sent_at": "2026-12-30T00:15:15.897318",
       "route": "GIG->CNF",
       "source": "american",
       "cabin": "economy"
     },
     "GIG-GRU|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-26T00:15:54.442596",
+      "sent_at": "2026-12-30T00:15:15.897318",
       "route": "GIG->GRU",
       "source": "american",
       "cabin": "economy"
     },
     "SDU-BSB|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-27T00:14:06.461384",
+      "sent_at": "2026-12-30T00:15:15.897318",
       "route": "SDU->BSB",
       "source": "american",
       "cabin": "economy"
@@ -1030,15 +1048,8 @@
     },
     "GIG-CGH|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-28T00:12:32.731326",
+      "sent_at": "2026-12-30T00:15:15.897318",
       "route": "GIG->CGH",
-      "source": "american",
-      "cabin": "economy"
-    },
-    "GIG-NVT|american|economy": {
-      "miles": 7500,
-      "sent_at": "2026-12-22T12:05:56.526154",
-      "route": "GIG->NVT",
       "source": "american",
       "cabin": "economy"
     },
@@ -1058,14 +1069,14 @@
     },
     "SDU-GRU|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-22T00:13:46.697415",
+      "sent_at": "2026-12-30T00:15:15.897318",
       "route": "SDU->GRU",
       "source": "american",
       "cabin": "economy"
     },
     "GIG-VCP|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-28T00:12:32.731326",
+      "sent_at": "2026-12-30T00:15:15.897318",
       "route": "GIG->VCP",
       "source": "american",
       "cabin": "economy"
@@ -1086,23 +1097,16 @@
     },
     "GIG-SSA|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-22T00:13:46.697415",
+      "sent_at": "2026-12-30T00:15:15.897318",
       "route": "GIG->SSA",
       "source": "american",
       "cabin": "economy"
     },
     "SDU-CNF|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-28T00:12:32.731326",
+      "sent_at": "2026-12-30T00:15:15.897318",
       "route": "SDU->CNF",
       "source": "american",
-      "cabin": "economy"
-    },
-    "SDU-CNF|american_drop|economy": {
-      "miles": 7500,
-      "sent_at": "2026-12-22T00:13:48.678787",
-      "route": "SDU->CNF",
-      "source": "american_drop",
       "cabin": "economy"
     },
     "SDU-BSB|american_drop|economy": {
@@ -1121,7 +1125,7 @@
     },
     "GIG-POA|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-25T00:15:45.193133",
+      "sent_at": "2026-12-30T00:15:15.897318",
       "route": "GIG->POA",
       "source": "american",
       "cabin": "economy"
@@ -1149,7 +1153,7 @@
     },
     "GIG-AJU|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-25T12:07:14.378257",
+      "sent_at": "2026-12-30T00:15:15.897318",
       "route": "GIG->AJU",
       "source": "american",
       "cabin": "economy"
@@ -1173,6 +1177,55 @@
       "sent_at": "2026-12-26T12:07:10.681220",
       "route": "GIG->CWB",
       "source": "latam_drop",
+      "cabin": "economy"
+    },
+    "GIG-VIX|american|economy": {
+      "miles": 7500,
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "GIG->VIX",
+      "source": "american",
+      "cabin": "economy"
+    },
+    "GIG-MCZ|american|economy": {
+      "miles": 7500,
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "GIG->MCZ",
+      "source": "american",
+      "cabin": "economy"
+    },
+    "GIG-FLN|american|economy": {
+      "miles": 7500,
+      "sent_at": "2026-12-30T00:15:15.897318",
+      "route": "GIG->FLN",
+      "source": "american",
+      "cabin": "economy"
+    },
+    "GIG-MCZ|american_drop|economy": {
+      "miles": 7500,
+      "sent_at": "2026-12-30T00:15:17.023806",
+      "route": "GIG->MCZ",
+      "source": "american_drop",
+      "cabin": "economy"
+    },
+    "GIG-FLN|american_drop|economy": {
+      "miles": 7500,
+      "sent_at": "2026-12-30T00:15:20.760808",
+      "route": "GIG->FLN",
+      "source": "american_drop",
+      "cabin": "economy"
+    },
+    "GIG-SSA|american_drop|economy": {
+      "miles": 7500,
+      "sent_at": "2026-12-30T00:15:24.470179",
+      "route": "GIG->SSA",
+      "source": "american_drop",
+      "cabin": "economy"
+    },
+    "GIG-AJU|american_drop|economy": {
+      "miles": 7500,
+      "sent_at": "2026-12-30T00:15:27.630681",
+      "route": "GIG->AJU",
+      "source": "american_drop",
       "cabin": "economy"
     }
   }

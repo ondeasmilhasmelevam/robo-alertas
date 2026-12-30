@@ -1,11 +1,5 @@
 {
   "alerts": {
-    "GIG-JFK-smiles-79000-7f8122dc": {
-      "sent_at": "2026-12-15T12:05:54.520583",
-      "route": "GIG->JFK",
-      "source": "smiles",
-      "miles": 79000
-    },
     "GIG-JFK-smiles-223000-a401d2d9": {
       "sent_at": "2026-12-16T00:13:51.151308",
       "route": "GIG->JFK",
@@ -323,6 +317,12 @@
       "route": "GIG->JFK",
       "source": "smiles",
       "miles": 223000
+    },
+    "GIG-JFK-smiles-223000-b2e7c780": {
+      "sent_at": "2026-12-30T00:13:19.254369",
+      "route": "GIG->JFK",
+      "source": "smiles",
+      "miles": 223000
     }
   },
   "best_prices": {
@@ -335,7 +335,7 @@
     },
     "GIG-JFK|smiles|business": {
       "miles": 223000,
-      "sent_at": "2026-12-29T00:10:06.206134",
+      "sent_at": "2026-12-30T00:13:19.254369",
       "route": "GIG->JFK",
       "source": "smiles",
       "cabin": "business"
@@ -360,13 +360,6 @@
       "route": "GIG->JFK",
       "source": "smiles",
       "cabin": "economy"
-    },
-    "GIG-YYZ|smiles_drop|business": {
-      "miles": 247000,
-      "sent_at": "2026-12-23T00:12:33.477548",
-      "route": "GIG->YYZ",
-      "source": "smiles_drop",
-      "cabin": "business"
     },
     "GIG-MIA|smiles|business": {
       "miles": 194000,
