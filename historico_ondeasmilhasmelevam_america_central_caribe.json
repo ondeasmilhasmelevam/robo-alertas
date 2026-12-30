@@ -1,11 +1,5 @@
 {
   "alerts": {
-    "GRU-PTY-smiles_drop-67000-d41d8cd9": {
-      "sent_at": "2026-12-16T00:14:43.776471",
-      "route": "GRU->PTY",
-      "source": "smiles_drop",
-      "miles": 67000
-    },
     "GRU-PTY-smiles-67000-a401d2d9": {
       "sent_at": "2026-12-17T00:12:40.347705",
       "route": "GRU->PTY",
@@ -107,6 +101,18 @@
       "route": "GRU->PTY",
       "source": "smiles",
       "miles": 67000
+    },
+    "GRU-PTY-smiles-67000-b2e7c780": {
+      "sent_at": "2026-12-30T12:07:21.759978",
+      "route": "GRU->PTY",
+      "source": "smiles",
+      "miles": 67000
+    },
+    "GRU-PTY-smiles_drop-67000-d41d8cd9": {
+      "sent_at": "2026-12-30T12:07:23.480892",
+      "route": "GRU->PTY",
+      "source": "smiles_drop",
+      "miles": 67000
     }
   },
   "best_prices": {
@@ -126,9 +132,16 @@
     },
     "GRU-PTY|smiles|economy": {
       "miles": 67000,
-      "sent_at": "2026-12-30T00:14:19.787836",
+      "sent_at": "2026-12-30T12:07:21.759978",
       "route": "GRU->PTY",
       "source": "smiles",
+      "cabin": "economy"
+    },
+    "GRU-PTY|smiles_drop|economy": {
+      "miles": 67000,
+      "sent_at": "2026-12-30T12:07:23.480892",
+      "route": "GRU->PTY",
+      "source": "smiles_drop",
       "cabin": "economy"
     }
   }
