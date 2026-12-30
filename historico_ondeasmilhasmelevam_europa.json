@@ -1145,6 +1145,12 @@
       "route": "GIG->LHR",
       "source": "british",
       "miles": 55000
+    },
+    "GRU-MAD-british-20000-78ad224e": {
+      "sent_at": "2026-12-30T03:00:59.149888",
+      "route": "GRU->MAD",
+      "source": "british",
+      "miles": 20000
     }
   },
   "best_prices": {
@@ -1325,7 +1331,7 @@
     },
     "GRU-MAD|british|economy": {
       "miles": 20000,
-      "sent_at": "2026-12-26T00:13:52.227736",
+      "sent_at": "2026-12-30T03:00:59.149888",
       "route": "GRU->MAD",
       "source": "british",
       "cabin": "economy"
