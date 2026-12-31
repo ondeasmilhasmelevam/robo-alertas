@@ -1,65 +1,5 @@
 {
   "alerts": {
-    "GIG-JFK-smiles-223000-a401d2d9": {
-      "sent_at": "2026-12-16T00:13:51.151308",
-      "route": "GIG->JFK",
-      "source": "smiles",
-      "miles": 223000
-    },
-    "GIG-YYZ-smiles-247000-7f80f87f": {
-      "sent_at": "2026-12-16T00:13:51.151308",
-      "route": "GIG->YYZ",
-      "source": "smiles",
-      "miles": 247000
-    },
-    "GIG-MCO-smiles-207000-a401d2d9": {
-      "sent_at": "2026-12-16T12:04:59.515752",
-      "route": "GIG->MCO",
-      "source": "smiles",
-      "miles": 207000
-    },
-    "GIG-DFW-smiles-254000-a401d2d9": {
-      "sent_at": "2026-12-16T12:04:59.515752",
-      "route": "GIG->DFW",
-      "source": "smiles",
-      "miles": 254000
-    },
-    "GIG-MCO-smiles_drop-207000-d41d8cd9": {
-      "sent_at": "2026-12-16T12:05:00.889664",
-      "route": "GIG->MCO",
-      "source": "smiles_drop",
-      "miles": 207000
-    },
-    "GIG-MIA-smiles-194000-a401d2d9": {
-      "sent_at": "2026-12-17T00:11:43.092999",
-      "route": "GIG->MIA",
-      "source": "smiles",
-      "miles": 194000
-    },
-    "GIG-YYZ-smiles-247000-6bf4412c": {
-      "sent_at": "2026-12-17T00:11:43.092999",
-      "route": "GIG->YYZ",
-      "source": "smiles",
-      "miles": 247000
-    },
-    "GIG-JFK-smiles-79000-a401d2d9": {
-      "sent_at": "2026-12-17T00:11:43.092999",
-      "route": "GIG->JFK",
-      "source": "smiles",
-      "miles": 79000
-    },
-    "GIG-JFK-smiles_drop-79000-d41d8cd9": {
-      "sent_at": "2026-12-17T00:11:45.007211",
-      "route": "GIG->JFK",
-      "source": "smiles_drop",
-      "miles": 79000
-    },
-    "GIG-JFK-smiles_drop-223000-d41d8cd9": {
-      "sent_at": "2026-12-17T00:11:48.671720",
-      "route": "GIG->JFK",
-      "source": "smiles_drop",
-      "miles": 223000
-    },
     "GIG-MCO-smiles-207000-f48d98f4": {
       "sent_at": "2026-12-17T12:08:10.657782",
       "route": "GIG->MCO",
@@ -323,6 +263,12 @@
       "route": "GIG->JFK",
       "source": "smiles",
       "miles": 223000
+    },
+    "GIG-DFW-smiles-243000-b2e7c780": {
+      "sent_at": "2026-12-31T00:13:15.239308",
+      "route": "GIG->DFW",
+      "source": "smiles",
+      "miles": 243000
     }
   },
   "best_prices": {
@@ -348,8 +294,8 @@
       "cabin": "business"
     },
     "GIG-DFW|smiles|business": {
-      "miles": 254000,
-      "sent_at": "2026-12-28T12:07:25.242010",
+      "miles": 243000,
+      "sent_at": "2026-12-31T00:13:15.239308",
       "route": "GIG->DFW",
       "source": "smiles",
       "cabin": "business"
