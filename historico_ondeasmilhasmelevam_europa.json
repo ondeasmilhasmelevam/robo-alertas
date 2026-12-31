@@ -1073,6 +1073,24 @@
       "route": "GIG->LHR",
       "source": "british",
       "miles": 55000
+    },
+    "LIM-MAD-iberia-36750-57cc1b80": {
+      "sent_at": "2026-12-31T03:00:52.002796",
+      "route": "LIM->MAD",
+      "source": "iberia",
+      "miles": 36750
+    },
+    "GRU-MAD-british-36750-b5292a4a": {
+      "sent_at": "2026-12-31T03:00:53.288657",
+      "route": "GRU->MAD",
+      "source": "british",
+      "miles": 36750
+    },
+    "LIM-MAD-iberia-50500-1968fd5c": {
+      "sent_at": "2026-12-31T03:00:54.557851",
+      "route": "LIM->MAD",
+      "source": "iberia",
+      "miles": 50500
     }
   },
   "best_prices": {
@@ -1113,7 +1131,7 @@
     },
     "GRU-MAD|british|premium": {
       "miles": 36750,
-      "sent_at": "2026-12-31T00:12:56.885328",
+      "sent_at": "2026-12-31T03:00:53.288657",
       "route": "GRU->MAD",
       "source": "british",
       "cabin": "premium"
@@ -1360,6 +1378,20 @@
       "miles": 60500,
       "sent_at": "2026-12-29T03:01:39.161375",
       "route": "EZE->MAD",
+      "source": "iberia",
+      "cabin": "business"
+    },
+    "LIM-MAD|iberia|premium": {
+      "miles": 36750,
+      "sent_at": "2026-12-31T03:00:52.002796",
+      "route": "LIM->MAD",
+      "source": "iberia",
+      "cabin": "premium"
+    },
+    "LIM-MAD|iberia|business": {
+      "miles": 50500,
+      "sent_at": "2026-12-31T03:00:54.557851",
+      "route": "LIM->MAD",
       "source": "iberia",
       "cabin": "business"
     }
