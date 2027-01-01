@@ -1,5 +1,55 @@
 [
  {
+  "id": "REC-MAD-iberia-economy",
+  "origem_iata": "REC",
+  "destino_iata": "MAD",
+  "programa_id": "iberia",
+  "programa": "Avios",
+  "companhia": "Iberia",
+  "cabine": "Econômica",
+  "milhas_ida": 16000,
+  "taxa_ida": 7320.0,
+  "datas_ida": [
+   {
+    "ano": 2027,
+    "mes": 2,
+    "dias": "10"
+   },
+   {
+    "ano": 2027,
+    "mes": 5,
+    "dias": "29"
+   },
+   {
+    "ano": 2027,
+    "mes": 6,
+    "dias": "5 (4)"
+   }
+  ],
+  "milhas_volta": 16000,
+  "taxa_volta": 7542.0,
+  "datas_volta": [
+   {
+    "ano": 2027,
+    "mes": 9,
+    "dias": "15 (4), 22, 27, 29"
+   },
+   {
+    "ano": 2027,
+    "mes": 10,
+    "dias": "4, 23"
+   },
+   {
+    "ano": 2027,
+    "mes": 11,
+    "dias": "4 (1), 10, 11, 12, 13 (3), 14, 16, 17 (2), 19 (2)"
+   }
+  ],
+  "data": "2027-01-01T03:02:46.348402Z",
+  "total_milhas": 32000,
+  "fonte": "robo-alertas"
+ },
+ {
   "id": "CNF-EZE-smiles-economy",
   "origem_iata": "CNF",
   "destino_iata": "EZE",
@@ -1978,7 +2028,7 @@
    {
     "ano": 2027,
     "mes": 11,
-    "dias": "18 (1), 19 (2), 21 (2), 23 (2), 24 (2), 26 (1), 28 (1), 30 (2)"
+    "dias": "4 (2), 18 (1), 19 (2), 21 (2), 23 (2), 24 (2), 26 (1), 28 (1), 30 (2)"
    },
    {
     "ano": 2027,
@@ -4959,96 +5009,6 @@
   ],
   "data": "2026-12-18T03:03:13.079289Z",
   "total_milhas": 88000,
-  "fonte": "robo-alertas"
- },
- {
-  "id": "GRU-BCN-flyingblue-business",
-  "origem_iata": "GRU",
-  "destino_iata": "BCN",
-  "programa_id": "flyingblue",
-  "programa": "Flying Blue",
-  "companhia": "Air France/KLM",
-  "cabine": "Executiva",
-  "milhas_ida": 63750,
-  "taxa_ida": 2970.0,
-  "datas_ida": [
-   {
-    "ano": 2026,
-    "mes": 12,
-    "dias": "31"
-   }
-  ],
-  "milhas_volta": 63750,
-  "taxa_volta": 38540.0,
-  "datas_volta": [
-   {
-    "ano": 2027,
-    "mes": 2,
-    "dias": "24, 25"
-   },
-   {
-    "ano": 2027,
-    "mes": 3,
-    "dias": "1, 3, 10, 16 (4), 17, 23 (4)"
-   },
-   {
-    "ano": 2027,
-    "mes": 4,
-    "dias": "6, 7, 13"
-   }
-  ],
-  "data": "2026-12-18T00:12:41.813274Z",
-  "total_milhas": 127500,
-  "fonte": "robo-alertas"
- },
- {
-  "id": "GRU-LHR-flyingblue-business",
-  "origem_iata": "GRU",
-  "destino_iata": "LHR",
-  "programa_id": "flyingblue",
-  "programa": "Flying Blue",
-  "companhia": "Air France/KLM",
-  "cabine": "Executiva",
-  "milhas_ida": 63750,
-  "taxa_ida": 4040.0,
-  "datas_ida": [
-   {
-    "ano": 2026,
-    "mes": 12,
-    "dias": "24 (4)"
-   }
-  ],
-  "milhas_volta": 63750,
-  "taxa_volta": 71040.0,
-  "datas_volta": [
-   {
-    "ano": 2026,
-    "mes": 12,
-    "dias": "25"
-   },
-   {
-    "ano": 2027,
-    "mes": 2,
-    "dias": "23, 24, 25, 26"
-   },
-   {
-    "ano": 2027,
-    "mes": 3,
-    "dias": "3, 4, 5, 10, 11, 15, 16, 24 (2)"
-   },
-   {
-    "ano": 2027,
-    "mes": 4,
-    "dias": "2 (3), 6, 7, 8 (4), 13, 14 (4), 15"
-   },
-   {
-    "ano": 2027,
-    "mes": 5,
-    "dias": "6, 11 (1)"
-   }
-  ],
-  "data": "2026-12-18T00:12:41.813274Z",
-  "total_milhas": 127500,
   "fonte": "robo-alertas"
  }
 ]
