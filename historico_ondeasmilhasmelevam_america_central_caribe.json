@@ -113,6 +113,12 @@
       "route": "GRU->PTY",
       "source": "smiles",
       "miles": 67000
+    },
+    "GRU-PTY-smiles-67000-28d4d477": {
+      "sent_at": "2027-01-01T00:12:02.808460",
+      "route": "GRU->PTY",
+      "source": "smiles",
+      "miles": 67000
     }
   },
   "best_prices": {
@@ -132,7 +138,7 @@
     },
     "GRU-PTY|smiles|economy": {
       "miles": 67000,
-      "sent_at": "2026-12-31T12:06:06.228492",
+      "sent_at": "2027-01-01T00:12:02.808460",
       "route": "GRU->PTY",
       "source": "smiles",
       "cabin": "economy"

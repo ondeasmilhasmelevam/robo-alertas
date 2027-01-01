@@ -1,11 +1,5 @@
 {
   "alerts": {
-    "GIG-VCP-american-7500-a401d2d9": {
-      "sent_at": "2026-12-17T12:10:01.497662",
-      "route": "GIG->VCP",
-      "source": "american",
-      "miles": 7500
-    },
     "GIG-NVT-american-7500-be77fd71": {
       "sent_at": "2026-12-18T00:12:41.804113",
       "route": "GIG->NVT",
@@ -929,6 +923,24 @@
       "route": "GIG->GYN",
       "source": "american_drop",
       "miles": 7500
+    },
+    "GIG-CGH-american-7500-988a22c8": {
+      "sent_at": "2027-01-01T00:12:17.623527",
+      "route": "GIG->CGH",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-VCP-american-7500-988a22c8": {
+      "sent_at": "2027-01-01T00:12:17.623527",
+      "route": "GIG->VCP",
+      "source": "american",
+      "miles": 7500
+    },
+    "GIG-NVT-american-7500-988a22c8": {
+      "sent_at": "2027-01-01T00:12:17.623527",
+      "route": "GIG->NVT",
+      "source": "american",
+      "miles": 7500
     }
   },
   "best_prices": {
@@ -976,7 +988,7 @@
     },
     "GIG-CGH|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-31T00:14:55.004801",
+      "sent_at": "2027-01-01T00:12:17.623527",
       "route": "GIG->CGH",
       "source": "american",
       "cabin": "economy"
@@ -1004,7 +1016,7 @@
     },
     "GIG-VCP|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-31T00:14:55.004801",
+      "sent_at": "2027-01-01T00:12:17.623527",
       "route": "GIG->VCP",
       "source": "american",
       "cabin": "economy"
@@ -1144,7 +1156,7 @@
     },
     "GIG-NVT|american|economy": {
       "miles": 7500,
-      "sent_at": "2026-12-31T00:14:55.004801",
+      "sent_at": "2027-01-01T00:12:17.623527",
       "route": "GIG->NVT",
       "source": "american",
       "cabin": "economy"
