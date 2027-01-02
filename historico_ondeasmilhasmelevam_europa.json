@@ -1019,6 +1019,18 @@
       "route": "EZE->LHR",
       "source": "british",
       "miles": 60500
+    },
+    "EZE-MAD-iberia-44000-a7c95978": {
+      "sent_at": "2027-01-02T03:05:30.656862",
+      "route": "EZE->MAD",
+      "source": "iberia",
+      "miles": 44000
+    },
+    "EZE-LHR-british-77000-05d059ac": {
+      "sent_at": "2027-01-02T03:05:31.859691",
+      "route": "EZE->LHR",
+      "source": "british",
+      "miles": 77000
     }
   },
   "best_prices": {
@@ -1031,7 +1043,7 @@
     },
     "EZE-LHR|british|business": {
       "miles": 77000,
-      "sent_at": "2027-01-01T00:10:55.723136",
+      "sent_at": "2027-01-02T03:05:31.859691",
       "route": "EZE->LHR",
       "source": "british",
       "cabin": "business"
@@ -1224,6 +1236,13 @@
       "route": "REC->MAD",
       "source": "british",
       "cabin": "business"
+    },
+    "EZE-MAD|iberia|premium": {
+      "miles": 44000,
+      "sent_at": "2027-01-02T03:05:30.656862",
+      "route": "EZE->MAD",
+      "source": "iberia",
+      "cabin": "premium"
     }
   }
 }
